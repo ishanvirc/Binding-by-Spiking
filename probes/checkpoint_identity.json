@@ -1,0 +1,73 @@
+{
+ "checkpoints": [
+  "results/checkpoints/front_end_seed0.pt",
+  "results/checkpoints/front_end_seed1.pt",
+  "results/checkpoints/front_end_seed2.pt",
+  "results/checkpoints/front_end_seed3.pt",
+  "results/checkpoints/front_end_seed4.pt"
+ ],
+ "n_tensors": 46,
+ "identical_across_seeds": [
+  "ff.ff0.weight",
+  "ff.ff_int.1.weight",
+  "ff.ff_int.1.bias",
+  "ff.ff_int.2.weight",
+  "ff.ff_int.2.bias",
+  "ff.ff_out.1.weight",
+  "ff.ff_out.1.bias",
+  "ff.ff_out.2.weight",
+  "ff.ff_out.2.bias",
+  "substrate.blocks.0.lif.threshold",
+  "substrate.blocks.0.lif.graded_spikes_factor",
+  "substrate.blocks.0.lif.reset_mechanism_val",
+  "substrate.blocks.0.lif.beta",
+  "substrate.blocks.1.lif.threshold",
+  "substrate.blocks.1.lif.graded_spikes_factor",
+  "substrate.blocks.1.lif.reset_mechanism_val",
+  "substrate.blocks.1.lif.beta",
+  "substrate.blocks.2.lif.threshold",
+  "substrate.blocks.2.lif.graded_spikes_factor",
+  "substrate.blocks.2.lif.reset_mechanism_val",
+  "substrate.blocks.2.lif.beta",
+  "substrate.readout_lif.threshold",
+  "substrate.readout_lif.graded_spikes_factor",
+  "substrate.readout_lif.reset_mechanism_val",
+  "substrate.readout_lif.beta",
+  "sidecar.input_layer.fb.weight",
+  "sidecar.input_layer.li.weight",
+  "sidecar.input_layer.li.bias",
+  "sidecar.hidden1.ff.weight",
+  "sidecar.hidden1.ff.bias",
+  "sidecar.hidden1.fb.weight",
+  "sidecar.hidden1.h.weight",
+  "sidecar.hidden2.ff.weight",
+  "sidecar.hidden2.ff.bias",
+  "sidecar.hidden2.h.weight",
+  "sidecar.output_layer.skip.0.weight",
+  "sidecar.output_layer.skip.1.weight",
+  "sidecar.output_layer.skip.2.weight"
+ ],
+ "differing_across_seeds": [
+  "substrate.conv_in.weight",
+  "substrate.blocks.0.conv1.weight",
+  "substrate.blocks.0.conv2.weight",
+  "substrate.blocks.1.conv1.weight",
+  "substrate.blocks.1.conv2.weight",
+  "substrate.blocks.2.conv1.weight",
+  "substrate.blocks.2.conv2.weight",
+  "substrate.conv_out.weight"
+ ],
+ "groups": {
+  "ff": 9,
+  "substrate": 24,
+  "sidecar": 13
+ },
+ "identical_by_group": {
+  "ff": 9,
+  "substrate": 16,
+  "sidecar": 13
+ },
+ "elements_all": 46699,
+ "elements_loop": 35852,
+ "loop_share": 0.767725218955438
+}

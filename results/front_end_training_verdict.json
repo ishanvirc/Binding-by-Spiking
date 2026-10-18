@@ -1,0 +1,384 @@
+{
+  "meta": {
+    "stage1_path": "results/checkpoints/loop_relearnn.pt",
+    "gamma2": 0.5,
+    "hidden": 64,
+    "n_blocks": 3,
+    "elem_px": 5,
+    "compute_grid": 180,
+    "t_max": 240,
+    "budget": 20000,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "GO_BAR": 0.85,
+    "frozen_harness_baseline_sha": "5b641ee9a7751cf069cff8dea6580c004fccfaff",
+    "device": "cuda",
+    "gapped": true,
+    "align_hw": 4
+  },
+  "per_seed": [
+    {
+      "seed": 0,
+      "net_path": "results/checkpoints/front_end_seed0.pt",
+      "final_acc": 0.996,
+      "final_ci": [
+        0.9855342847848231,
+        0.9989023694773173
+      ],
+      "block_accs": [
+        0.836,
+        0.944,
+        0.962,
+        0.986,
+        0.996,
+        0.996,
+        0.972,
+        0.996,
+        0.984,
+        0.994,
+        0.994,
+        0.994,
+        0.988,
+        0.988,
+        0.988,
+        0.988,
+        0.994,
+        0.994,
+        0.994,
+        0.994
+      ],
+      "conv2_max_final": 0.36025378108024597,
+      "l_align_final": 9.549840011266042e-05,
+      "std_final": [
+        0.01667317366041243,
+        0.1051037318482995,
+        0.02347971325367689
+      ],
+      "noloop_ablation_acc": 0.562,
+      "ablation_ok": true,
+      "trials_to_converge": 10000,
+      "frozen_held": true,
+      "crit2_emergence_delta": {
+        "emerges": false,
+        "evaluable": false,
+        "n_common_before": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "n_common_after": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "seed": 1,
+      "net_path": "results/checkpoints/front_end_seed1.pt",
+      "final_acc": 0.996,
+      "final_ci": [
+        0.9855342847848231,
+        0.9989023694773173
+      ],
+      "block_accs": [
+        0.452,
+        0.78,
+        0.92,
+        0.968,
+        0.99,
+        0.996,
+        0.994,
+        0.996,
+        0.99,
+        0.994,
+        0.994,
+        0.994,
+        0.988,
+        0.988,
+        0.988,
+        0.988,
+        0.994,
+        0.994,
+        0.994,
+        0.994
+      ],
+      "conv2_max_final": 0.3110697865486145,
+      "l_align_final": 1.8804297775432133e-07,
+      "std_final": [
+        0.016651564912870526,
+        0.10649632415175438,
+        0.02356104226410389
+      ],
+      "noloop_ablation_acc": 0.562,
+      "ablation_ok": true,
+      "trials_to_converge": 10000,
+      "frozen_held": true,
+      "crit2_emergence_delta": {
+        "emerges": false,
+        "evaluable": false,
+        "n_common_before": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "n_common_after": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "seed": 2,
+      "net_path": "results/checkpoints/front_end_seed2.pt",
+      "final_acc": 0.996,
+      "final_ci": [
+        0.9855342847848231,
+        0.9989023694773173
+      ],
+      "block_accs": [
+        0.964,
+        0.982,
+        0.994,
+        0.994,
+        0.996,
+        0.996,
+        0.996,
+        0.958,
+        0.994,
+        0.994,
+        0.994,
+        0.994,
+        0.988,
+        0.988,
+        0.988,
+        0.988,
+        0.996,
+        0.996,
+        0.996,
+        0.996
+      ],
+      "conv2_max_final": 0.29003986716270447,
+      "l_align_final": 1.017375421952238e-07,
+      "std_final": [
+        0.016664352018386126,
+        0.10583357395231724,
+        0.023563678804785014
+      ],
+      "noloop_ablation_acc": 0.562,
+      "ablation_ok": true,
+      "trials_to_converge": 10000,
+      "frozen_held": true,
+      "crit2_emergence_delta": {
+        "emerges": false,
+        "evaluable": false,
+        "n_common_before": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "n_common_after": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "seed": 3,
+      "net_path": "results/checkpoints/front_end_seed3.pt",
+      "final_acc": 0.996,
+      "final_ci": [
+        0.9855342847848231,
+        0.9989023694773173
+      ],
+      "block_accs": [
+        0.752,
+        0.996,
+        0.992,
+        0.994,
+        0.996,
+        0.996,
+        0.996,
+        0.996,
+        0.994,
+        0.994,
+        0.994,
+        0.994,
+        0.988,
+        0.988,
+        0.988,
+        0.988,
+        0.994,
+        0.994,
+        0.994,
+        0.994
+      ],
+      "conv2_max_final": 0.3202241063117981,
+      "l_align_final": 2.857795891486603e-09,
+      "std_final": [
+        0.016664351958781482,
+        0.10586827424168586,
+        0.023563678782433272
+      ],
+      "noloop_ablation_acc": 0.562,
+      "ablation_ok": true,
+      "trials_to_converge": 10000,
+      "frozen_held": true,
+      "crit2_emergence_delta": {
+        "emerges": false,
+        "evaluable": false,
+        "n_common_before": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "n_common_after": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "seed": 4,
+      "net_path": "results/checkpoints/front_end_seed4.pt",
+      "final_acc": 0.996,
+      "final_ci": [
+        0.9855342847848231,
+        0.9989023694773173
+      ],
+      "block_accs": [
+        0.976,
+        0.996,
+        0.986,
+        0.99,
+        0.996,
+        0.996,
+        0.996,
+        0.996,
+        0.992,
+        0.994,
+        0.994,
+        0.994,
+        0.988,
+        0.988,
+        0.988,
+        0.988,
+        0.994,
+        0.994,
+        0.994,
+        0.994
+      ],
+      "conv2_max_final": 0.2601434588432312,
+      "l_align_final": 0.0,
+      "std_final": [
+        0.016664352025836705,
+        0.10510981822013855,
+        0.023563678856939076
+      ],
+      "noloop_ablation_acc": 0.562,
+      "ablation_ok": true,
+      "trials_to_converge": 10000,
+      "frozen_held": true,
+      "crit2_emergence_delta": {
+        "emerges": false,
+        "evaluable": false,
+        "n_common_before": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "n_common_after": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "classification": {
+    "crit1_agg": {
+      "crit1_pass": true,
+      "n_seeds": 5,
+      "enough_seeds": true,
+      "per_seed_min_final": 0.996,
+      "per_seed_mean_final": 0.9960000000000001,
+      "plateau_ok_by_seed": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "per_seed_crit1_pass": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "reason": "pass"
+    },
+    "crit2_emergence_vec": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "verdict": {
+      "real_win": false,
+      "clauses": {
+        "crit1_and_crit2_per_seed": false,
+        "conv2_floor_3a": false,
+        "task_support_3b": false,
+        "parity_3c": false,
+        "cosmetic_control_3d": false
+      },
+      "n_clauses_passed": 0,
+      "effective_comparisons": 0,
+      "held_out_confirmed": false,
+      "feature_divergence": {
+        "conv2_max": 0.36025378108024597,
+        "task_support_mean_div": null,
+        "parity_div_frac": null,
+        "cosmetic_control_margin": null
+      }
+    },
+    "n_ablation_ok": 5,
+    "ablation_acc_by_seed": [
+      0.562,
+      0.562,
+      0.562,
+      0.562,
+      0.562
+    ]
+  }
+}

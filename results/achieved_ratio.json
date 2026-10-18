@@ -1,0 +1,579 @@
+{
+  "cfg": {
+    "beta": 0.25,
+    "vth": 0.5,
+    "t_sub": 6,
+    "reset": "subtract"
+  },
+  "floor": 0.3750915750915751,
+  "ratio_nominal": 4.343,
+  "n_per_seed": 200,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "device": "cuda",
+  "calibration_n_stimuli": 12,
+  "per_seed": [
+    {
+      "seed": 0,
+      "floor": 0.3750915750915751,
+      "ratio_nominal": 4.343,
+      "n_scored": 200,
+      "path_accuracy": 1.0,
+      "wilson95": [
+        0.9811546736227335,
+        1.0
+      ],
+      "stimuli_excluded_by_solvability_filter": 2,
+      "warm_calibration_median": {
+        "y0": 0.7974357008934021,
+        "y1": 2.036146879196167,
+        "y2": 7.116489410400391
+      },
+      "current_gain_per_locus": {
+        "y0": 2.0428264107032645,
+        "y1": 0.8000516697822009,
+        "y2": 0.22890819007500748
+      },
+      "drive_over_floor_nominal": {
+        "y0": 4.343,
+        "y1": 4.343,
+        "y2": 4.343
+      },
+      "warm_scored_run_median": {
+        "y0": 0.6279018521308899,
+        "y1": 2.2994892597198486,
+        "y2": 3.204860210418701
+      },
+      "ratio_achieved": {
+        "y0": 3.419683544076723,
+        "y1": 4.904696197017898,
+        "y2": 1.9558390508537717
+      },
+      "abs_rel_deviation": {
+        "y0": 0.2125987694964948,
+        "y1": 0.1293336857052494,
+        "y2": 0.5496571377265089
+      },
+      "reservoir": {
+        "y0": {
+          "n_positive_seen": 1312822,
+          "n_retained": 1312822,
+          "cap": 4000000,
+          "subsampled": false
+        },
+        "y1": {
+          "n_positive_seen": 1175473,
+          "n_retained": 1175473,
+          "cap": 4000000,
+          "subsampled": false
+        },
+        "y2": {
+          "n_positive_seen": 188340,
+          "n_retained": 188340,
+          "cap": 4000000,
+          "subsampled": false
+        }
+      },
+      "warm_relu_at_scored_n_median": {
+        "y0": 0.7974357008934021,
+        "y1": 2.036146879196167,
+        "y2": 7.116515159606934
+      },
+      "reservoir_relu_at_scored_n": {
+        "y0": {
+          "n_positive_seen": 659832,
+          "n_retained": 659832,
+          "cap": 4000000,
+          "subsampled": false
+        },
+        "y1": {
+          "n_positive_seen": 592487,
+          "n_retained": 592487,
+          "cap": 4000000,
+          "subsampled": false
+        },
+        "y2": {
+          "n_positive_seen": 109890,
+          "n_retained": 109890,
+          "cap": 4000000,
+          "subsampled": false
+        }
+      },
+      "dev_sample_component": {
+        "y0": 0.0,
+        "y1": 0.0,
+        "y2": 3.6182456064626223e-06
+      },
+      "dev_substrate_component": {
+        "y0": 0.2125987694964948,
+        "y1": 0.1293336857052494,
+        "y2": 0.5496587671716959
+      },
+      "settle_steps_spiking": {
+        "mean": 49.255,
+        "min": 23,
+        "max": 83
+      },
+      "settle_steps_relu": {
+        "mean": 23.47,
+        "min": 13,
+        "max": 35
+      }
+    },
+    {
+      "seed": 1,
+      "floor": 0.3750915750915751,
+      "ratio_nominal": 4.343,
+      "n_scored": 200,
+      "path_accuracy": 1.0,
+      "wilson95": [
+        0.9811546736227335,
+        1.0
+      ],
+      "stimuli_excluded_by_solvability_filter": 0,
+      "warm_calibration_median": {
+        "y0": 0.7974357008934021,
+        "y1": 2.036146879196167,
+        "y2": 7.116515159606934
+      },
+      "current_gain_per_locus": {
+        "y0": 2.0428264107032645,
+        "y1": 0.8000516697822009,
+        "y2": 0.22890736183195126
+      },
+      "drive_over_floor_nominal": {
+        "y0": 4.343,
+        "y1": 4.343,
+        "y2": 4.343
+      },
+      "warm_scored_run_median": {
+        "y0": 0.6279018521308899,
+        "y1": 2.2994892597198486,
+        "y2": 3.204860210418701
+      },
+      "ratio_achieved": {
+        "y0": 3.419683544076723,
+        "y1": 4.904696197017898,
+        "y2": 1.9558319741733243
+      },
+      "abs_rel_deviation": {
+        "y0": 0.2125987694964948,
+        "y1": 0.1293336857052494,
+        "y2": 0.5496587671716959
+      },
+      "reservoir": {
+        "y0": {
+          "n_positive_seen": 1225577,
+          "n_retained": 1225577,
+          "cap": 4000000,
+          "subsampled": false
+        },
+        "y1": {
+          "n_positive_seen": 1089660,
+          "n_retained": 1089660,
+          "cap": 4000000,
+          "subsampled": false
+        },
+        "y2": {
+          "n_positive_seen": 184860,
+          "n_retained": 184860,
+          "cap": 4000000,
+          "subsampled": false
+        }
+      },
+      "warm_relu_at_scored_n_median": {
+        "y0": 0.7974357008934021,
+        "y1": 2.036146879196167,
+        "y2": 7.116515159606934
+      },
+      "reservoir_relu_at_scored_n": {
+        "y0": {
+          "n_positive_seen": 601282,
+          "n_retained": 601282,
+          "cap": 4000000,
+          "subsampled": false
+        },
+        "y1": {
+          "n_positive_seen": 537527,
+          "n_retained": 537527,
+          "cap": 4000000,
+          "subsampled": false
+        },
+        "y2": {
+          "n_positive_seen": 105078,
+          "n_retained": 105078,
+          "cap": 4000000,
+          "subsampled": false
+        }
+      },
+      "dev_sample_component": {
+        "y0": 0.0,
+        "y1": 0.0,
+        "y2": 0.0
+      },
+      "dev_substrate_component": {
+        "y0": 0.2125987694964948,
+        "y1": 0.1293336857052494,
+        "y2": 0.5496587671716959
+      },
+      "settle_steps_spiking": {
+        "mean": 48.95,
+        "min": 23,
+        "max": 80
+      },
+      "settle_steps_relu": {
+        "mean": 22.665,
+        "min": 13,
+        "max": 35
+      }
+    },
+    {
+      "seed": 2,
+      "floor": 0.3750915750915751,
+      "ratio_nominal": 4.343,
+      "n_scored": 200,
+      "path_accuracy": 1.0,
+      "wilson95": [
+        0.9811546736227335,
+        1.0
+      ],
+      "stimuli_excluded_by_solvability_filter": 3,
+      "warm_calibration_median": {
+        "y0": 0.7974357008934021,
+        "y1": 2.036146879196167,
+        "y2": 7.116515159606934
+      },
+      "current_gain_per_locus": {
+        "y0": 2.0428264107032645,
+        "y1": 0.8000516697822009,
+        "y2": 0.22890736183195126
+      },
+      "drive_over_floor_nominal": {
+        "y0": 4.343,
+        "y1": 4.343,
+        "y2": 4.343
+      },
+      "warm_scored_run_median": {
+        "y0": 0.6279018521308899,
+        "y1": 2.2994892597198486,
+        "y2": 3.185580253601074
+      },
+      "ratio_achieved": {
+        "y0": 3.419683544076723,
+        "y1": 4.904696197017898,
+        "y2": 1.9440659832942186
+      },
+      "abs_rel_deviation": {
+        "y0": 0.2125987694964948,
+        "y1": 0.1293336857052494,
+        "y2": 0.5523679522693488
+      },
+      "reservoir": {
+        "y0": {
+          "n_positive_seen": 1263302,
+          "n_retained": 1263302,
+          "cap": 4000000,
+          "subsampled": false
+        },
+        "y1": {
+          "n_positive_seen": 1127937,
+          "n_retained": 1127937,
+          "cap": 4000000,
+          "subsampled": false
+        },
+        "y2": {
+          "n_positive_seen": 180876,
+          "n_retained": 180876,
+          "cap": 4000000,
+          "subsampled": false
+        }
+      },
+      "warm_relu_at_scored_n_median": {
+        "y0": 0.7974357008934021,
+        "y1": 2.036146879196167,
+        "y2": 7.116515159606934
+      },
+      "reservoir_relu_at_scored_n": {
+        "y0": {
+          "n_positive_seen": 631568,
+          "n_retained": 631568,
+          "cap": 4000000,
+          "subsampled": false
+        },
+        "y1": {
+          "n_positive_seen": 568252,
+          "n_retained": 568252,
+          "cap": 4000000,
+          "subsampled": false
+        },
+        "y2": {
+          "n_positive_seen": 103566,
+          "n_retained": 103566,
+          "cap": 4000000,
+          "subsampled": false
+        }
+      },
+      "dev_sample_component": {
+        "y0": 0.0,
+        "y1": 0.0,
+        "y2": 0.0
+      },
+      "dev_substrate_component": {
+        "y0": 0.2125987694964948,
+        "y1": 0.1293336857052494,
+        "y2": 0.5523679522693488
+      },
+      "settle_steps_spiking": {
+        "mean": 50.32,
+        "min": 24,
+        "max": 84
+      },
+      "settle_steps_relu": {
+        "mean": 23.555,
+        "min": 13,
+        "max": 37
+      }
+    },
+    {
+      "seed": 3,
+      "floor": 0.3750915750915751,
+      "ratio_nominal": 4.343,
+      "n_scored": 200,
+      "path_accuracy": 1.0,
+      "wilson95": [
+        0.9811546736227335,
+        1.0
+      ],
+      "stimuli_excluded_by_solvability_filter": 4,
+      "warm_calibration_median": {
+        "y0": 0.7974357008934021,
+        "y1": 2.036146879196167,
+        "y2": 6.676939010620117
+      },
+      "current_gain_per_locus": {
+        "y0": 2.0428264107032645,
+        "y1": 0.8000516697822009,
+        "y2": 0.2439774735146811
+      },
+      "drive_over_floor_nominal": {
+        "y0": 4.343,
+        "y1": 4.343,
+        "y2": 4.343
+      },
+      "warm_scored_run_median": {
+        "y0": 0.6279018521308899,
+        "y1": 2.2994892597198486,
+        "y2": 3.1171984672546387
+      },
+      "ratio_achieved": {
+        "y0": 3.419683544076723,
+        "y1": 4.904696197017898,
+        "y2": 2.0275747497099816
+      },
+      "abs_rel_deviation": {
+        "y0": 0.2125987694964948,
+        "y1": 0.1293336857052494,
+        "y2": 0.5331395925143951
+      },
+      "reservoir": {
+        "y0": {
+          "n_positive_seen": 1243621,
+          "n_retained": 1243621,
+          "cap": 4000000,
+          "subsampled": false
+        },
+        "y1": {
+          "n_positive_seen": 1111119,
+          "n_retained": 1111119,
+          "cap": 4000000,
+          "subsampled": false
+        },
+        "y2": {
+          "n_positive_seen": 179988,
+          "n_retained": 179988,
+          "cap": 4000000,
+          "subsampled": false
+        }
+      },
+      "warm_relu_at_scored_n_median": {
+        "y0": 0.7974357008934021,
+        "y1": 2.036146879196167,
+        "y2": 7.116515159606934
+      },
+      "reservoir_relu_at_scored_n": {
+        "y0": {
+          "n_positive_seen": 620284,
+          "n_retained": 620284,
+          "cap": 4000000,
+          "subsampled": false
+        },
+        "y1": {
+          "n_positive_seen": 558321,
+          "n_retained": 558321,
+          "cap": 4000000,
+          "subsampled": false
+        },
+        "y2": {
+          "n_positive_seen": 104628,
+          "n_retained": 104628,
+          "cap": 4000000,
+          "subsampled": false
+        }
+      },
+      "dev_sample_component": {
+        "y0": 0.0,
+        "y1": 0.0,
+        "y2": 0.06583498041357583
+      },
+      "dev_substrate_component": {
+        "y0": 0.2125987694964948,
+        "y1": 0.1293336857052494,
+        "y2": 0.5619768387556121
+      },
+      "settle_steps_spiking": {
+        "mean": 49.62,
+        "min": 27,
+        "max": 80
+      },
+      "settle_steps_relu": {
+        "mean": 23.205,
+        "min": 15,
+        "max": 36
+      }
+    },
+    {
+      "seed": 4,
+      "floor": 0.3750915750915751,
+      "ratio_nominal": 4.343,
+      "n_scored": 200,
+      "path_accuracy": 1.0,
+      "wilson95": [
+        0.9811546736227335,
+        1.0
+      ],
+      "stimuli_excluded_by_solvability_filter": 0,
+      "warm_calibration_median": {
+        "y0": 0.7974357008934021,
+        "y1": 2.036146879196167,
+        "y2": 7.116515159606934
+      },
+      "current_gain_per_locus": {
+        "y0": 2.0428264107032645,
+        "y1": 0.8000516697822009,
+        "y2": 0.22890736183195126
+      },
+      "drive_over_floor_nominal": {
+        "y0": 4.343,
+        "y1": 4.343,
+        "y2": 4.343
+      },
+      "warm_scored_run_median": {
+        "y0": 0.6279018521308899,
+        "y1": 2.2994892597198486,
+        "y2": 3.204860210418701
+      },
+      "ratio_achieved": {
+        "y0": 3.419683544076723,
+        "y1": 4.904696197017898,
+        "y2": 1.9558319741733243
+      },
+      "abs_rel_deviation": {
+        "y0": 0.2125987694964948,
+        "y1": 0.1293336857052494,
+        "y2": 0.5496587671716959
+      },
+      "reservoir": {
+        "y0": {
+          "n_positive_seen": 1296932,
+          "n_retained": 1296932,
+          "cap": 4000000,
+          "subsampled": false
+        },
+        "y1": {
+          "n_positive_seen": 1161200,
+          "n_retained": 1161200,
+          "cap": 4000000,
+          "subsampled": false
+        },
+        "y2": {
+          "n_positive_seen": 193644,
+          "n_retained": 193644,
+          "cap": 4000000,
+          "subsampled": false
+        }
+      },
+      "warm_relu_at_scored_n_median": {
+        "y0": 0.7974357008934021,
+        "y1": 2.036146879196167,
+        "y2": 7.116515159606934
+      },
+      "reservoir_relu_at_scored_n": {
+        "y0": {
+          "n_positive_seen": 621904,
+          "n_retained": 621904,
+          "cap": 4000000,
+          "subsampled": false
+        },
+        "y1": {
+          "n_positive_seen": 560094,
+          "n_retained": 560094,
+          "cap": 4000000,
+          "subsampled": false
+        },
+        "y2": {
+          "n_positive_seen": 107580,
+          "n_retained": 107580,
+          "cap": 4000000,
+          "subsampled": false
+        }
+      },
+      "dev_sample_component": {
+        "y0": 0.0,
+        "y1": 0.0,
+        "y2": 0.0
+      },
+      "dev_substrate_component": {
+        "y0": 0.2125987694964948,
+        "y1": 0.1293336857052494,
+        "y2": 0.5496587671716959
+      },
+      "settle_steps_spiking": {
+        "mean": 50.58,
+        "min": 23,
+        "max": 90
+      },
+      "settle_steps_relu": {
+        "mean": 23.11,
+        "min": 13,
+        "max": 35
+      }
+    }
+  ],
+  "pooled_abs_rel_deviation": {
+    "y0": 0.2125987694964948,
+    "y1": 0.1293336857052494,
+    "y2": 0.546896443370729
+  },
+  "pooled_dev_sample_component": {
+    "y0": 0.0,
+    "y1": 0.0,
+    "y2": 0.013167719731836457
+  },
+  "pooled_dev_substrate_component": {
+    "y0": 0.2125987694964948,
+    "y1": 0.1293336857052494,
+    "y2": 0.5526642185080097
+  },
+  "tolerance": 0.01,
+  "breaching_loci": [
+    "y0",
+    "y1",
+    "y2"
+  ],
+  "produced_by": "achieved_ratio.py"
+}

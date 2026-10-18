@@ -1,0 +1,975 @@
+{
+ "networks": {
+  "0": {
+   "file": "results/checkpoints/front_end_seed0.pt",
+   "front_end_convolutions": {
+    "substrate.conv_in": {
+     "shape": [
+      3,
+      3,
+      1,
+      1
+     ],
+     "numel": 9,
+     "zeros": 0
+    },
+    "substrate.blocks.0.conv1": {
+     "shape": [
+      64,
+      3,
+      3,
+      3
+     ],
+     "numel": 1728,
+     "zeros": 0
+    },
+    "substrate.blocks.0.conv2": {
+     "shape": [
+      3,
+      64,
+      3,
+      3
+     ],
+     "numel": 1728,
+     "zeros": 0
+    },
+    "substrate.blocks.1.conv1": {
+     "shape": [
+      64,
+      3,
+      3,
+      3
+     ],
+     "numel": 1728,
+     "zeros": 0
+    },
+    "substrate.blocks.1.conv2": {
+     "shape": [
+      3,
+      64,
+      3,
+      3
+     ],
+     "numel": 1728,
+     "zeros": 0
+    },
+    "substrate.blocks.2.conv1": {
+     "shape": [
+      64,
+      3,
+      3,
+      3
+     ],
+     "numel": 1728,
+     "zeros": 0
+    },
+    "substrate.blocks.2.conv2": {
+     "shape": [
+      3,
+      64,
+      3,
+      3
+     ],
+     "numel": 1728,
+     "zeros": 0
+    },
+    "substrate.conv_out": {
+     "shape": [
+      3,
+      3,
+      1,
+      1
+     ],
+     "numel": 9,
+     "zeros": 0
+    }
+   },
+   "zeros_eight": 0,
+   "numel_eight": 10386,
+   "zeros_spike_fed": 0,
+   "numel_spike_fed": 5193,
+   "loop_kernels_for_contrast": {
+    "sidecar.input_layer.fb": {
+     "shape": [
+      3,
+      1,
+      3,
+      3
+     ],
+     "numel": 27,
+     "zeros": 15
+    },
+    "sidecar.input_layer.li": {
+     "shape": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "numel": 81,
+     "zeros": 78
+    },
+    "sidecar.hidden1.ff": {
+     "shape": [
+      1,
+      3,
+      1,
+      1
+     ],
+     "numel": 3,
+     "zeros": 0
+    },
+    "sidecar.hidden1.fb": {
+     "shape": [
+      6,
+      1,
+      3,
+      3
+     ],
+     "numel": 54,
+     "zeros": 0
+    },
+    "sidecar.hidden1.h": {
+     "shape": [
+      1,
+      1,
+      3,
+      3
+     ],
+     "numel": 9,
+     "zeros": 5
+    },
+    "sidecar.hidden2.ff": {
+     "shape": [
+      6,
+      1,
+      3,
+      3
+     ],
+     "numel": 54,
+     "zeros": 0
+    },
+    "sidecar.hidden2.h": {
+     "shape": [
+      6,
+      6,
+      3,
+      3
+     ],
+     "numel": 324,
+     "zeros": 180
+    },
+    "sidecar.output_layer.skip.0": {
+     "shape": [
+      1,
+      3,
+      1,
+      1
+     ],
+     "numel": 3,
+     "zeros": 0
+    },
+    "sidecar.output_layer.skip.1": {
+     "shape": [
+      1,
+      1,
+      71,
+      71
+     ],
+     "numel": 5041,
+     "zeros": 5040
+    },
+    "sidecar.output_layer.skip.2": {
+     "shape": [
+      6,
+      1,
+      71,
+      71
+     ],
+     "numel": 30246,
+     "zeros": 30192
+    }
+   },
+   "loop_zeros": 35510,
+   "loop_numel": 35842
+  },
+  "1": {
+   "file": "results/checkpoints/front_end_seed1.pt",
+   "front_end_convolutions": {
+    "substrate.conv_in": {
+     "shape": [
+      3,
+      3,
+      1,
+      1
+     ],
+     "numel": 9,
+     "zeros": 0
+    },
+    "substrate.blocks.0.conv1": {
+     "shape": [
+      64,
+      3,
+      3,
+      3
+     ],
+     "numel": 1728,
+     "zeros": 0
+    },
+    "substrate.blocks.0.conv2": {
+     "shape": [
+      3,
+      64,
+      3,
+      3
+     ],
+     "numel": 1728,
+     "zeros": 0
+    },
+    "substrate.blocks.1.conv1": {
+     "shape": [
+      64,
+      3,
+      3,
+      3
+     ],
+     "numel": 1728,
+     "zeros": 0
+    },
+    "substrate.blocks.1.conv2": {
+     "shape": [
+      3,
+      64,
+      3,
+      3
+     ],
+     "numel": 1728,
+     "zeros": 0
+    },
+    "substrate.blocks.2.conv1": {
+     "shape": [
+      64,
+      3,
+      3,
+      3
+     ],
+     "numel": 1728,
+     "zeros": 0
+    },
+    "substrate.blocks.2.conv2": {
+     "shape": [
+      3,
+      64,
+      3,
+      3
+     ],
+     "numel": 1728,
+     "zeros": 0
+    },
+    "substrate.conv_out": {
+     "shape": [
+      3,
+      3,
+      1,
+      1
+     ],
+     "numel": 9,
+     "zeros": 0
+    }
+   },
+   "zeros_eight": 0,
+   "numel_eight": 10386,
+   "zeros_spike_fed": 0,
+   "numel_spike_fed": 5193,
+   "loop_kernels_for_contrast": {
+    "sidecar.input_layer.fb": {
+     "shape": [
+      3,
+      1,
+      3,
+      3
+     ],
+     "numel": 27,
+     "zeros": 15
+    },
+    "sidecar.input_layer.li": {
+     "shape": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "numel": 81,
+     "zeros": 78
+    },
+    "sidecar.hidden1.ff": {
+     "shape": [
+      1,
+      3,
+      1,
+      1
+     ],
+     "numel": 3,
+     "zeros": 0
+    },
+    "sidecar.hidden1.fb": {
+     "shape": [
+      6,
+      1,
+      3,
+      3
+     ],
+     "numel": 54,
+     "zeros": 0
+    },
+    "sidecar.hidden1.h": {
+     "shape": [
+      1,
+      1,
+      3,
+      3
+     ],
+     "numel": 9,
+     "zeros": 5
+    },
+    "sidecar.hidden2.ff": {
+     "shape": [
+      6,
+      1,
+      3,
+      3
+     ],
+     "numel": 54,
+     "zeros": 0
+    },
+    "sidecar.hidden2.h": {
+     "shape": [
+      6,
+      6,
+      3,
+      3
+     ],
+     "numel": 324,
+     "zeros": 180
+    },
+    "sidecar.output_layer.skip.0": {
+     "shape": [
+      1,
+      3,
+      1,
+      1
+     ],
+     "numel": 3,
+     "zeros": 0
+    },
+    "sidecar.output_layer.skip.1": {
+     "shape": [
+      1,
+      1,
+      71,
+      71
+     ],
+     "numel": 5041,
+     "zeros": 5040
+    },
+    "sidecar.output_layer.skip.2": {
+     "shape": [
+      6,
+      1,
+      71,
+      71
+     ],
+     "numel": 30246,
+     "zeros": 30192
+    }
+   },
+   "loop_zeros": 35510,
+   "loop_numel": 35842
+  },
+  "2": {
+   "file": "results/checkpoints/front_end_seed2.pt",
+   "front_end_convolutions": {
+    "substrate.conv_in": {
+     "shape": [
+      3,
+      3,
+      1,
+      1
+     ],
+     "numel": 9,
+     "zeros": 0
+    },
+    "substrate.blocks.0.conv1": {
+     "shape": [
+      64,
+      3,
+      3,
+      3
+     ],
+     "numel": 1728,
+     "zeros": 0
+    },
+    "substrate.blocks.0.conv2": {
+     "shape": [
+      3,
+      64,
+      3,
+      3
+     ],
+     "numel": 1728,
+     "zeros": 0
+    },
+    "substrate.blocks.1.conv1": {
+     "shape": [
+      64,
+      3,
+      3,
+      3
+     ],
+     "numel": 1728,
+     "zeros": 0
+    },
+    "substrate.blocks.1.conv2": {
+     "shape": [
+      3,
+      64,
+      3,
+      3
+     ],
+     "numel": 1728,
+     "zeros": 0
+    },
+    "substrate.blocks.2.conv1": {
+     "shape": [
+      64,
+      3,
+      3,
+      3
+     ],
+     "numel": 1728,
+     "zeros": 0
+    },
+    "substrate.blocks.2.conv2": {
+     "shape": [
+      3,
+      64,
+      3,
+      3
+     ],
+     "numel": 1728,
+     "zeros": 0
+    },
+    "substrate.conv_out": {
+     "shape": [
+      3,
+      3,
+      1,
+      1
+     ],
+     "numel": 9,
+     "zeros": 0
+    }
+   },
+   "zeros_eight": 0,
+   "numel_eight": 10386,
+   "zeros_spike_fed": 0,
+   "numel_spike_fed": 5193,
+   "loop_kernels_for_contrast": {
+    "sidecar.input_layer.fb": {
+     "shape": [
+      3,
+      1,
+      3,
+      3
+     ],
+     "numel": 27,
+     "zeros": 15
+    },
+    "sidecar.input_layer.li": {
+     "shape": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "numel": 81,
+     "zeros": 78
+    },
+    "sidecar.hidden1.ff": {
+     "shape": [
+      1,
+      3,
+      1,
+      1
+     ],
+     "numel": 3,
+     "zeros": 0
+    },
+    "sidecar.hidden1.fb": {
+     "shape": [
+      6,
+      1,
+      3,
+      3
+     ],
+     "numel": 54,
+     "zeros": 0
+    },
+    "sidecar.hidden1.h": {
+     "shape": [
+      1,
+      1,
+      3,
+      3
+     ],
+     "numel": 9,
+     "zeros": 5
+    },
+    "sidecar.hidden2.ff": {
+     "shape": [
+      6,
+      1,
+      3,
+      3
+     ],
+     "numel": 54,
+     "zeros": 0
+    },
+    "sidecar.hidden2.h": {
+     "shape": [
+      6,
+      6,
+      3,
+      3
+     ],
+     "numel": 324,
+     "zeros": 180
+    },
+    "sidecar.output_layer.skip.0": {
+     "shape": [
+      1,
+      3,
+      1,
+      1
+     ],
+     "numel": 3,
+     "zeros": 0
+    },
+    "sidecar.output_layer.skip.1": {
+     "shape": [
+      1,
+      1,
+      71,
+      71
+     ],
+     "numel": 5041,
+     "zeros": 5040
+    },
+    "sidecar.output_layer.skip.2": {
+     "shape": [
+      6,
+      1,
+      71,
+      71
+     ],
+     "numel": 30246,
+     "zeros": 30192
+    }
+   },
+   "loop_zeros": 35510,
+   "loop_numel": 35842
+  },
+  "3": {
+   "file": "results/checkpoints/front_end_seed3.pt",
+   "front_end_convolutions": {
+    "substrate.conv_in": {
+     "shape": [
+      3,
+      3,
+      1,
+      1
+     ],
+     "numel": 9,
+     "zeros": 0
+    },
+    "substrate.blocks.0.conv1": {
+     "shape": [
+      64,
+      3,
+      3,
+      3
+     ],
+     "numel": 1728,
+     "zeros": 0
+    },
+    "substrate.blocks.0.conv2": {
+     "shape": [
+      3,
+      64,
+      3,
+      3
+     ],
+     "numel": 1728,
+     "zeros": 0
+    },
+    "substrate.blocks.1.conv1": {
+     "shape": [
+      64,
+      3,
+      3,
+      3
+     ],
+     "numel": 1728,
+     "zeros": 0
+    },
+    "substrate.blocks.1.conv2": {
+     "shape": [
+      3,
+      64,
+      3,
+      3
+     ],
+     "numel": 1728,
+     "zeros": 0
+    },
+    "substrate.blocks.2.conv1": {
+     "shape": [
+      64,
+      3,
+      3,
+      3
+     ],
+     "numel": 1728,
+     "zeros": 0
+    },
+    "substrate.blocks.2.conv2": {
+     "shape": [
+      3,
+      64,
+      3,
+      3
+     ],
+     "numel": 1728,
+     "zeros": 0
+    },
+    "substrate.conv_out": {
+     "shape": [
+      3,
+      3,
+      1,
+      1
+     ],
+     "numel": 9,
+     "zeros": 0
+    }
+   },
+   "zeros_eight": 0,
+   "numel_eight": 10386,
+   "zeros_spike_fed": 0,
+   "numel_spike_fed": 5193,
+   "loop_kernels_for_contrast": {
+    "sidecar.input_layer.fb": {
+     "shape": [
+      3,
+      1,
+      3,
+      3
+     ],
+     "numel": 27,
+     "zeros": 15
+    },
+    "sidecar.input_layer.li": {
+     "shape": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "numel": 81,
+     "zeros": 78
+    },
+    "sidecar.hidden1.ff": {
+     "shape": [
+      1,
+      3,
+      1,
+      1
+     ],
+     "numel": 3,
+     "zeros": 0
+    },
+    "sidecar.hidden1.fb": {
+     "shape": [
+      6,
+      1,
+      3,
+      3
+     ],
+     "numel": 54,
+     "zeros": 0
+    },
+    "sidecar.hidden1.h": {
+     "shape": [
+      1,
+      1,
+      3,
+      3
+     ],
+     "numel": 9,
+     "zeros": 5
+    },
+    "sidecar.hidden2.ff": {
+     "shape": [
+      6,
+      1,
+      3,
+      3
+     ],
+     "numel": 54,
+     "zeros": 0
+    },
+    "sidecar.hidden2.h": {
+     "shape": [
+      6,
+      6,
+      3,
+      3
+     ],
+     "numel": 324,
+     "zeros": 180
+    },
+    "sidecar.output_layer.skip.0": {
+     "shape": [
+      1,
+      3,
+      1,
+      1
+     ],
+     "numel": 3,
+     "zeros": 0
+    },
+    "sidecar.output_layer.skip.1": {
+     "shape": [
+      1,
+      1,
+      71,
+      71
+     ],
+     "numel": 5041,
+     "zeros": 5040
+    },
+    "sidecar.output_layer.skip.2": {
+     "shape": [
+      6,
+      1,
+      71,
+      71
+     ],
+     "numel": 30246,
+     "zeros": 30192
+    }
+   },
+   "loop_zeros": 35510,
+   "loop_numel": 35842
+  },
+  "4": {
+   "file": "results/checkpoints/front_end_seed4.pt",
+   "front_end_convolutions": {
+    "substrate.conv_in": {
+     "shape": [
+      3,
+      3,
+      1,
+      1
+     ],
+     "numel": 9,
+     "zeros": 0
+    },
+    "substrate.blocks.0.conv1": {
+     "shape": [
+      64,
+      3,
+      3,
+      3
+     ],
+     "numel": 1728,
+     "zeros": 0
+    },
+    "substrate.blocks.0.conv2": {
+     "shape": [
+      3,
+      64,
+      3,
+      3
+     ],
+     "numel": 1728,
+     "zeros": 0
+    },
+    "substrate.blocks.1.conv1": {
+     "shape": [
+      64,
+      3,
+      3,
+      3
+     ],
+     "numel": 1728,
+     "zeros": 0
+    },
+    "substrate.blocks.1.conv2": {
+     "shape": [
+      3,
+      64,
+      3,
+      3
+     ],
+     "numel": 1728,
+     "zeros": 0
+    },
+    "substrate.blocks.2.conv1": {
+     "shape": [
+      64,
+      3,
+      3,
+      3
+     ],
+     "numel": 1728,
+     "zeros": 0
+    },
+    "substrate.blocks.2.conv2": {
+     "shape": [
+      3,
+      64,
+      3,
+      3
+     ],
+     "numel": 1728,
+     "zeros": 0
+    },
+    "substrate.conv_out": {
+     "shape": [
+      3,
+      3,
+      1,
+      1
+     ],
+     "numel": 9,
+     "zeros": 0
+    }
+   },
+   "zeros_eight": 0,
+   "numel_eight": 10386,
+   "zeros_spike_fed": 0,
+   "numel_spike_fed": 5193,
+   "loop_kernels_for_contrast": {
+    "sidecar.input_layer.fb": {
+     "shape": [
+      3,
+      1,
+      3,
+      3
+     ],
+     "numel": 27,
+     "zeros": 15
+    },
+    "sidecar.input_layer.li": {
+     "shape": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "numel": 81,
+     "zeros": 78
+    },
+    "sidecar.hidden1.ff": {
+     "shape": [
+      1,
+      3,
+      1,
+      1
+     ],
+     "numel": 3,
+     "zeros": 0
+    },
+    "sidecar.hidden1.fb": {
+     "shape": [
+      6,
+      1,
+      3,
+      3
+     ],
+     "numel": 54,
+     "zeros": 0
+    },
+    "sidecar.hidden1.h": {
+     "shape": [
+      1,
+      1,
+      3,
+      3
+     ],
+     "numel": 9,
+     "zeros": 5
+    },
+    "sidecar.hidden2.ff": {
+     "shape": [
+      6,
+      1,
+      3,
+      3
+     ],
+     "numel": 54,
+     "zeros": 0
+    },
+    "sidecar.hidden2.h": {
+     "shape": [
+      6,
+      6,
+      3,
+      3
+     ],
+     "numel": 324,
+     "zeros": 180
+    },
+    "sidecar.output_layer.skip.0": {
+     "shape": [
+      1,
+      3,
+      1,
+      1
+     ],
+     "numel": 3,
+     "zeros": 0
+    },
+    "sidecar.output_layer.skip.1": {
+     "shape": [
+      1,
+      1,
+      71,
+      71
+     ],
+     "numel": 5041,
+     "zeros": 5040
+    },
+    "sidecar.output_layer.skip.2": {
+     "shape": [
+      6,
+      1,
+      71,
+      71
+     ],
+     "numel": 30246,
+     "zeros": 30192
+    }
+   },
+   "loop_zeros": 35510,
+   "loop_numel": 35842
+  }
+ },
+ "front_end_zeros_total": 0,
+ "front_end_numel_total": 51930,
+ "spike_fed_zeros_total": 0,
+ "spike_fed_numel_total": 25965,
+ "loop_zeros_total": 177550,
+ "loop_numel_total": 179210
+}

@@ -1,0 +1,504 @@
+{
+ "rows": [
+  {
+   "length": 30,
+   "file": "results/length_sweep_T1/len_L030_T1_exact_cap2400.json",
+   "networks": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "rate": {
+    "acc_per_network": [
+     0.97,
+     0.98,
+     0.99,
+     0.98,
+     0.99
+    ],
+    "acc_mean": 0.982,
+    "iters_per_network": [
+     100.555,
+     105.015,
+     105.85,
+     105.645,
+     106.74
+    ],
+    "iters_mean": 104.76,
+    "loop_spikes_mean": 0,
+    "dense_macs_nine_mean": 567611507,
+    "dense_macs_ten_mean": 842546275,
+    "exact_nzw_sops_nine_mean": 0,
+    "exact_nzw_sops_nine_per_network": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "nonbinary_input_elements_nine": [
+     72021891,
+     64820995,
+     64871029,
+     64629793,
+     64644868
+    ],
+    "n_scored": [
+     200,
+     200,
+     200,
+     200,
+     200
+    ]
+   },
+   "spiking_all_loci_T1": {
+    "acc_per_network": [
+     0.99,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "acc_mean": 0.998,
+    "iters_per_network": [
+     103.55,
+     108.225,
+     109.43,
+     108.37,
+     110.54
+    ],
+    "iters_mean": 108.02,
+    "loop_spikes_mean": 156892,
+    "dense_macs_nine_mean": 576806432,
+    "dense_macs_ten_mean": 860301994,
+    "exact_nzw_sops_nine_mean": 1937627,
+    "exact_nzw_sops_nine_per_network": [
+     2113143,
+     1877167,
+     1892845,
+     1872355,
+     1932624
+    ],
+    "nonbinary_input_elements_nine": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "n_scored": [
+     200,
+     200,
+     200,
+     200,
+     200
+    ]
+   },
+   "diff_acc_T1_minus_rate": 0.016,
+   "iter_ratio_T1_over_rate": 1.031,
+   "dense_over_exact_T1": 297.7
+  },
+  {
+   "length": 60,
+   "file": "results/length_sweep_T1/len_L060_T1_exact_cap2400.json",
+   "networks": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "rate": {
+    "acc_per_network": [
+     0.915,
+     0.99,
+     0.955,
+     0.975,
+     0.995
+    ],
+    "acc_mean": 0.966,
+    "iters_per_network": [
+     174.01,
+     186.97,
+     185.185,
+     189.435,
+     187.625
+    ],
+    "iters_mean": 184.65,
+    "loop_spikes_mean": 0,
+    "dense_macs_nine_mean": 792788526,
+    "dense_macs_ten_mean": 1277370864,
+    "exact_nzw_sops_nine_mean": 0,
+    "exact_nzw_sops_nine_per_network": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "nonbinary_input_elements_nine": [
+     296765221,
+     227778406,
+     233759761,
+     228554180,
+     223166500
+    ],
+    "n_scored": [
+     200,
+     200,
+     200,
+     200,
+     200
+    ]
+   },
+   "spiking_all_loci_T1": {
+    "acc_per_network": [
+     0.945,
+     1.0,
+     0.985,
+     1.0,
+     1.0
+    ],
+    "acc_mean": 0.986,
+    "iters_per_network": [
+     186.615,
+     197.825,
+     201.92,
+     201.2,
+     199.33
+    ],
+    "iters_mean": 197.38,
+    "loop_spikes_mean": 600634,
+    "dense_macs_nine_mean": 828680306,
+    "dense_macs_ten_mean": 1346679130,
+    "exact_nzw_sops_nine_mean": 7445429,
+    "exact_nzw_sops_nine_per_network": [
+     9302937,
+     6809158,
+     7318853,
+     6941174,
+     6855025
+    ],
+    "nonbinary_input_elements_nine": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "n_scored": [
+     200,
+     200,
+     200,
+     200,
+     200
+    ]
+   },
+   "diff_acc_T1_minus_rate": 0.02,
+   "iter_ratio_T1_over_rate": 1.069,
+   "dense_over_exact_T1": 111.3
+  },
+  {
+   "length": 90,
+   "file": "results/length_sweep_T1/len_L090_T1_exact_cap2400.json",
+   "networks": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "rate": {
+    "acc_per_network": [
+     0.85,
+     0.96,
+     0.915,
+     0.945,
+     0.96
+    ],
+    "acc_mean": 0.926,
+    "iters_per_network": [
+     238.1,
+     265.965,
+     267.735,
+     272.49,
+     259.39
+    ],
+    "iters_mean": 260.74,
+    "loop_spikes_mean": 0,
+    "dense_macs_nine_mean": 1007273837,
+    "dense_macs_ten_mean": 1691549395,
+    "exact_nzw_sops_nine_mean": 0,
+    "exact_nzw_sops_nine_per_network": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "nonbinary_input_elements_nine": [
+     673204730,
+     490260250,
+     545755771,
+     527251194,
+     496233243
+    ],
+    "n_scored": [
+     200,
+     200,
+     200,
+     200,
+     200
+    ]
+   },
+   "spiking_all_loci_T1": {
+    "acc_per_network": [
+     0.91,
+     1.0,
+     0.965,
+     1.0,
+     1.0
+    ],
+    "acc_mean": 0.975,
+    "iters_per_network": [
+     251.315,
+     283.855,
+     285.2,
+     284.635,
+     278.165
+    ],
+    "iters_mean": 276.63,
+    "loop_spikes_mean": 1278543,
+    "dense_macs_nine_mean": 1052087119,
+    "dense_macs_ten_mean": 1778085389,
+    "exact_nzw_sops_nine_mean": 15859608,
+    "exact_nzw_sops_nine_per_network": [
+     20028830,
+     14684048,
+     15722800,
+     14626956,
+     14235402
+    ],
+    "nonbinary_input_elements_nine": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "n_scored": [
+     200,
+     200,
+     200,
+     200,
+     200
+    ]
+   },
+   "diff_acc_T1_minus_rate": 0.049,
+   "iter_ratio_T1_over_rate": 1.061,
+   "dense_over_exact_T1": 66.3
+  },
+  {
+   "length": 120,
+   "file": "results/length_sweep_T1/len_L120_T1_exact_cap2400.json",
+   "networks": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "rate": {
+    "acc_per_network": [
+     0.735,
+     0.935,
+     0.84,
+     0.94,
+     0.92
+    ],
+    "acc_mean": 0.874,
+    "iters_per_network": [
+     288.605,
+     323.45,
+     329.385,
+     327.09,
+     340.125
+    ],
+    "iters_mean": 321.73,
+    "loop_spikes_mean": 0,
+    "dense_macs_nine_mean": 1179206543,
+    "dense_macs_ten_mean": 2023557379,
+    "exact_nzw_sops_nine_mean": 0,
+    "exact_nzw_sops_nine_per_network": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "nonbinary_input_elements_nine": [
+     1227848058,
+     866437141,
+     972638988,
+     851771607,
+     939826893
+    ],
+    "n_scored": [
+     200,
+     200,
+     200,
+     200,
+     200
+    ]
+   },
+   "spiking_all_loci_T1": {
+    "acc_per_network": [
+     0.795,
+     1.0,
+     0.905,
+     1.0,
+     1.0
+    ],
+    "acc_mean": 0.94,
+    "iters_per_network": [
+     307.315,
+     345.64,
+     351.955,
+     354.935,
+     355.405
+    ],
+    "iters_mean": 343.05,
+    "loop_spikes_mean": 2231492,
+    "dense_macs_nine_mean": 1239300540,
+    "dense_macs_ten_mean": 2139600960,
+    "exact_nzw_sops_nine_mean": 27627602,
+    "exact_nzw_sops_nine_per_network": [
+     37525852,
+     23782453,
+     28338209,
+     24212649,
+     24278846
+    ],
+    "nonbinary_input_elements_nine": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "n_scored": [
+     200,
+     200,
+     200,
+     200,
+     200
+    ]
+   },
+   "diff_acc_T1_minus_rate": 0.066,
+   "iter_ratio_T1_over_rate": 1.066,
+   "dense_over_exact_T1": 44.9
+  },
+  {
+   "length": 150,
+   "file": "results/length_sweep_T1/len_L150_T1_exact_cap2400.json",
+   "networks": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "rate": {
+    "acc_per_network": [
+     0.745,
+     0.86,
+     0.825,
+     0.875,
+     0.895
+    ],
+    "acc_mean": 0.84,
+    "iters_per_network": [
+     324.365,
+     385.91,
+     392.105,
+     386.7,
+     392.475
+    ],
+    "iters_mean": 376.31,
+    "loop_spikes_mean": 0,
+    "dense_macs_nine_mean": 1333056647,
+    "dense_macs_ten_mean": 2320647235,
+    "exact_nzw_sops_nine_mean": 0,
+    "exact_nzw_sops_nine_per_network": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "nonbinary_input_elements_nine": [
+     1886663489,
+     1379534032,
+     1641633131,
+     1439447974,
+     1450905297
+    ],
+    "n_scored": [
+     200,
+     200,
+     200,
+     200,
+     200
+    ]
+   },
+   "spiking_all_loci_T1": {
+    "acc_per_network": [
+     0.83,
+     1.0,
+     0.885,
+     1.0,
+     1.0
+    ],
+    "acc_mean": 0.943,
+    "iters_per_network": [
+     345.185,
+     404.31,
+     411.51,
+     384.925,
+     398.095
+    ],
+    "iters_mean": 388.81,
+    "loop_spikes_mean": 3255268,
+    "dense_macs_nine_mean": 1368274734,
+    "dense_macs_ten_mean": 2388654576,
+    "exact_nzw_sops_nine_mean": 40099949,
+    "exact_nzw_sops_nine_per_network": [
+     57586878,
+     33965195,
+     43951219,
+     32291679,
+     32704773
+    ],
+    "nonbinary_input_elements_nine": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "n_scored": [
+     200,
+     200,
+     200,
+     200,
+     200
+    ]
+   },
+   "diff_acc_T1_minus_rate": 0.103,
+   "iter_ratio_T1_over_rate": 1.033,
+   "dense_over_exact_T1": 34.1
+  }
+ ]
+}

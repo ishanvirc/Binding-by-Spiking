@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mvbasnn"
+version = "0.1.0"
+description = "Spiking curve-tracing loop: a recurrent disinhibitory curve-tracing model under a rate carrier and a spiking carrier, with its evaluation scripts."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = { text = "MIT" }
+authors = [{ name = "Anonymous" }]
+keywords = [
+    "spiking-neural-networks",
+    "curve-tracing",
+    "perceptual-grouping",
+    "disinhibition",
+]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "matplotlib>=3.7",
+    "scikit-learn>=1.3",
+]
+
+[project.optional-dependencies]
+# network code only; tasks, metrics and analysis run on the core deps
+snn = [
+    "torch==2.12.1+cu126",
+    "snntorch==0.9.4",
+]
+dev = [
+    "pytest>=7.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["mvbasnn*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

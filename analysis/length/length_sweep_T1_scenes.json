@@ -1,0 +1,1417 @@
+{
+ "produced_by": "analysis/length/length_sweep_T1_scenes_36.py",
+ "inputs": [
+  {
+   "role": "reference t1",
+   "path": "analysis/length/length_sweep_L030_L150_T1.json",
+   "present": true,
+   "sha256": "8de5dc1e467d0b6eeb516150dd055a99779f45fefa271af18de3ef95ebded59a"
+  },
+  {
+   "role": "reference iterations",
+   "path": "analysis/length/length_sweep_iterations_36.json",
+   "present": true,
+   "sha256": "e21b6cdab0dffee5f9b24e53bad535d5a87eb36899490a5714f9c269a0178ffa"
+  },
+  {
+   "role": "reference separation",
+   "path": "analysis/length/length_sweep_separation_36.json",
+   "present": true,
+   "sha256": "3c43577651d250e254800f9fb949e1bca115eb76780ab781ec151006be234536"
+  },
+  {
+   "role": "one-step per-scene record",
+   "path": "results/length_sweep_T1/len_L030_T1_scenes_cap2400.json",
+   "sha256": "c4db4d7d56893f223dd515c8c7bcffdc469f80f5f8a318abcfc972e77c16775e",
+   "mode": "real",
+   "measured_at_head": "5dab0649",
+   "torch_version": "2.12.1+cu126",
+   "device": "cuda",
+   "cap": 2400,
+   "length_repair": "T1",
+   "lengths": [
+    30
+   ],
+   "networks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "scenes_per_network": 200
+  },
+  {
+   "role": "six-step record, rate arm reference",
+   "path": "results/matched_length/p2_L030_cap2400.json",
+   "present": true,
+   "sha256": "a57e68ae7544a0916196e3d85702e3c1cf8721c60856b165386a54a7866bd63f"
+  },
+  {
+   "role": "one-step per-scene record",
+   "path": "results/length_sweep_T1/len_L060_T1_scenes_cap2400.json",
+   "sha256": "e1efc3d8561a84b634b7748cd67766398c5c296a4f53075363355b8224baafbf",
+   "mode": "real",
+   "measured_at_head": "5dab0649",
+   "torch_version": "2.12.1+cu126",
+   "device": "cuda",
+   "cap": 2400,
+   "length_repair": "T1",
+   "lengths": [
+    60
+   ],
+   "networks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "scenes_per_network": 200
+  },
+  {
+   "role": "six-step record, rate arm reference",
+   "path": "results/matched_length/p2_L060_s0_cap2400.json",
+   "present": true,
+   "sha256": "a9cfb63bc0c731d4c1c730089442cef6212219c5b6e107bd13fb3fc924d68fb4"
+  },
+  {
+   "role": "six-step record, rate arm reference",
+   "path": "results/matched_length/p2_L060_s1_cap2400.json",
+   "present": true,
+   "sha256": "a0cab0ce36ac60dee17d75848e29a9e851051536c7cc27bada7a186a1ed01372"
+  },
+  {
+   "role": "six-step record, rate arm reference",
+   "path": "results/matched_length/p2_L060_s2_cap2400.json",
+   "present": true,
+   "sha256": "16a5de29f7e9f30ac566b5a027be424e42e7bbbdea1a309c43d041b24b2adaee"
+  },
+  {
+   "role": "six-step record, rate arm reference",
+   "path": "results/matched_length/p2_L060_s3_cap2400.json",
+   "present": true,
+   "sha256": "ab44b38fea5c9e5a114c336a5a9cefdc83cbdbdb4bf168584064212f0bc4adad"
+  },
+  {
+   "role": "six-step record, rate arm reference",
+   "path": "results/matched_length/p2_L060_s4_cap2400.json",
+   "present": true,
+   "sha256": "24270281d0e558cfb2ab1e44aa914425640895ede30ddb2714bcf0cfac3e4788"
+  },
+  {
+   "role": "one-step per-scene record",
+   "path": "results/length_sweep_T1/len_L090_T1_scenes_cap2400.json",
+   "sha256": "b388956eef99cb1ac9fd6f3241643382d1060c0831dfcf0c57ff39d2d0894648",
+   "mode": "real",
+   "measured_at_head": "5dab0649",
+   "torch_version": "2.12.1+cu126",
+   "device": "cuda",
+   "cap": 2400,
+   "length_repair": "T1",
+   "lengths": [
+    90
+   ],
+   "networks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "scenes_per_network": 200
+  },
+  {
+   "role": "six-step record, rate arm reference",
+   "path": "results/matched_length/p2_L090_s0_cap2400.json",
+   "present": true,
+   "sha256": "231a6fe7813d3fafb5ed056eae6ad96020eedb44f8f714c36a503e9cfcce239b"
+  },
+  {
+   "role": "six-step record, rate arm reference",
+   "path": "results/matched_length/p2_L090_s1_cap2400.json",
+   "present": true,
+   "sha256": "341a99a1979ea7611af7de0a052823bc275b77e7a9521a37029d9181e8a5c123"
+  },
+  {
+   "role": "six-step record, rate arm reference",
+   "path": "results/matched_length/p2_L090_s2_cap2400.json",
+   "present": true,
+   "sha256": "95504bb20b2c873a93a19e6a0cf624733532574e87bf79dbae4133d27849ebd2"
+  },
+  {
+   "role": "six-step record, rate arm reference",
+   "path": "results/matched_length/p2_L090_s3_cap2400.json",
+   "present": true,
+   "sha256": "157a5b3cf33f514ff3eb5e6f88f90702677776dfeb5fba0124d9e49547015a27"
+  },
+  {
+   "role": "six-step record, rate arm reference",
+   "path": "results/matched_length/p2_L090_s4_cap2400.json",
+   "present": true,
+   "sha256": "3002558700f3d16d452b175984f1378514b90573954c9cc9c6c70aeb27b0244d"
+  },
+  {
+   "role": "one-step per-scene record",
+   "path": "results/length_sweep_T1/len_L120_T1_scenes_cap2400.json",
+   "sha256": "a3055efc0a15170e41e302c0feb31c4a16231e91db14123631c7e6f721aa902a",
+   "mode": "real",
+   "measured_at_head": "5dab0649",
+   "torch_version": "2.12.1+cu126",
+   "device": "cuda",
+   "cap": 2400,
+   "length_repair": "T1",
+   "lengths": [
+    120
+   ],
+   "networks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "scenes_per_network": 200
+  },
+  {
+   "role": "six-step record, rate arm reference",
+   "path": "results/matched_length/p2_L120_s0_cap2400.json",
+   "present": true,
+   "sha256": "1e6531443f05b9c3b1b82cba9b0b29be07497ec116c418ad6263ae0d6d7c8dba"
+  },
+  {
+   "role": "six-step record, rate arm reference",
+   "path": "results/matched_length/p2_L120_s1_cap2400.json",
+   "present": true,
+   "sha256": "a6cb67449dda2caf22705a60beb2d571b5fe24ac2adfc0ad9ceb81e03a8100c1"
+  },
+  {
+   "role": "six-step record, rate arm reference",
+   "path": "results/matched_length/p2_L120_s2_cap2400.json",
+   "present": true,
+   "sha256": "d2ad9a1bc54ea64486638cab280cca34b2cd87e5ada2547e4f645d41ce378ca0"
+  },
+  {
+   "role": "six-step record, rate arm reference",
+   "path": "results/matched_length/p2_L120_s3_cap2400.json",
+   "present": true,
+   "sha256": "b51431e2c664c6be808d037d97648c286f1faec93dd04671ec0bf4186ada3491"
+  },
+  {
+   "role": "six-step record, rate arm reference",
+   "path": "results/matched_length/p2_L120_s4_cap2400.json",
+   "present": true,
+   "sha256": "4734be19001347690570fdf6c1e4e395f959fd509e71e5b395d5bbd7fbfb83c8"
+  },
+  {
+   "role": "one-step per-scene record",
+   "path": "results/length_sweep_T1/len_L150_T1_scenes_cap2400.json",
+   "sha256": "fda12d99baddf81687699569c9e9fcdfa729e1997fc2a4d2451576d84b7e287e",
+   "mode": "real",
+   "measured_at_head": "5dab0649",
+   "torch_version": "2.12.1+cu126",
+   "device": "cuda",
+   "cap": 2400,
+   "length_repair": "T1",
+   "lengths": [
+    150
+   ],
+   "networks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "scenes_per_network": 200
+  },
+  {
+   "role": "six-step record, rate arm reference",
+   "path": "results/matched_length/p2_L150_s0_cap2400.json",
+   "present": true,
+   "sha256": "4c963e83bd359f0e756c7d30ec95d91e74e5cc2aa61daf7a56178372ad36f5ee"
+  },
+  {
+   "role": "six-step record, rate arm reference",
+   "path": "results/matched_length/p2_L150_s1_cap2400.json",
+   "present": true,
+   "sha256": "f1eb48eb36ae1a7c8937bfdd0d9ff492b09123c8198eeccc94becc135da876ab"
+  },
+  {
+   "role": "six-step record, rate arm reference",
+   "path": "results/matched_length/p2_L150_s2_cap2400.json",
+   "present": true,
+   "sha256": "22d618ffa8075c74f8d573005a4fcbe847bb57a2e91308d09022d346af1f85c7"
+  },
+  {
+   "role": "six-step record, rate arm reference",
+   "path": "results/matched_length/p2_L150_s3_cap2400.json",
+   "present": true,
+   "sha256": "bb67590cca7066c323d3d8da844700a673dc665fb848613e5ffb9fc35276a320"
+  },
+  {
+   "role": "six-step record, rate arm reference",
+   "path": "results/matched_length/p2_L150_s4_cap2400.json",
+   "present": true,
+   "sha256": "22d6b279324fcc71220284263318326cbc9398cd71b9e6cc0f1c275a11d0b4f0"
+  }
+ ],
+ "lengths": [
+  30,
+  60,
+  90,
+  120,
+  150
+ ],
+ "networks": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "cap": 2400,
+ "arms": {
+  "rate": {
+   "all_scenes": {
+    "n_scenes": 5000,
+    "spearman_rho": 0.7773511049154286,
+    "slope_iterations_per_cell": 2.2672866666665903,
+    "intercept": 45.58100000000687
+   },
+   "correct_scenes": {
+    "n_scenes": 4588,
+    "spearman_rho": 0.7801075173576675,
+    "slope_iterations_per_cell": 2.145481093820747,
+    "intercept": 49.663464140766166
+   },
+   "medians": [
+    111.0,
+    193.0,
+    268.0,
+    324.5,
+    369.0
+   ],
+   "means": [
+    104.761,
+    184.645,
+    260.736,
+    321.731,
+    376.311
+   ],
+   "median_rose_at_every_step": true,
+   "mean_rose_at_every_step": true
+  },
+  "T1": {
+   "all_scenes": {
+    "n_scenes": 5000,
+    "spearman_rho": 0.7856217861409409,
+    "slope_iterations_per_cell": 2.357453333333352,
+    "intercept": 50.60719999999833
+   },
+   "correct_scenes": {
+    "n_scenes": 4842,
+    "spearman_rho": 0.7874007914362263,
+    "slope_iterations_per_cell": 2.3232560886910933,
+    "intercept": 51.73095831583427
+   },
+   "medians": [
+    115.0,
+    211.0,
+    293.5,
+    363.0,
+    396.5
+   ],
+   "means": [
+    108.023,
+    197.378,
+    276.634,
+    343.05,
+    388.805
+   ],
+   "median_rose_at_every_step": true,
+   "mean_rose_at_every_step": true
+  }
+ },
+ "by_length": {
+  "L30": {
+   "n_scenes": 1000,
+   "arms": {
+    "rate": {
+     "n": 1000,
+     "median": 111.0,
+     "mean": 104.761,
+     "min": 36,
+     "max": 232,
+     "per_network_mean": [
+      100.555,
+      105.015,
+      105.85,
+      105.645,
+      106.74
+     ],
+     "per_network_median": [
+      107.0,
+      111.5,
+      110.0,
+      111.0,
+      112.5
+     ],
+     "accuracy_per_network": [
+      0.97,
+      0.98,
+      0.99,
+      0.98,
+      0.99
+     ],
+     "accuracy_mean": 0.982
+    },
+    "T1": {
+     "n": 1000,
+     "median": 115.0,
+     "mean": 108.023,
+     "min": 34,
+     "max": 142,
+     "per_network_mean": [
+      103.55,
+      108.225,
+      109.43,
+      108.37,
+      110.54
+     ],
+     "per_network_median": [
+      114.0,
+      114.5,
+      115.0,
+      115.0,
+      117.0
+     ],
+     "accuracy_per_network": [
+      0.99,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "accuracy_mean": 0.998
+    }
+   },
+   "paired": {
+    "n_scenes": 1000,
+    "diff_median": 3.0,
+    "diff_mean": 3.262,
+    "diff_min": -108,
+    "diff_max": 74,
+    "n_one_step_more": 645,
+    "n_one_step_fewer": 286,
+    "n_equal": 69,
+    "ratio_of_medians": 1.0360360360360361,
+    "ratio_of_means": 1.0311375416424051,
+    "ratio_of_medians_per_network": [
+     1.0654205607476634,
+     1.0269058295964126,
+     1.0454545454545454,
+     1.0360360360360361,
+     1.04
+    ],
+    "ratio_of_means_per_network": [
+     1.0297846949430658,
+     1.0305670618483074,
+     1.0338214454416628,
+     1.0257939325098206,
+     1.0356005246393105
+    ]
+   },
+   "separation": {
+    "separated": {
+     "n_per_network": [
+      174,
+      179,
+      172,
+      172,
+      178
+     ],
+     "n": 875,
+     "arms": {
+      "rate": {
+       "correct_per_network": [
+        173,
+        179,
+        172,
+        172,
+        178
+       ],
+       "accuracy_mean": 0.9988505747126437,
+       "accuracy_pooled": 0.9988571428571429
+      },
+      "T1": {
+       "correct_per_network": [
+        172,
+        179,
+        172,
+        172,
+        178
+       ],
+       "accuracy_mean": 0.9977011494252874,
+       "accuracy_pooled": 0.9977142857142857
+      }
+     },
+     "discordant": {
+      "rate_only_correct": 1,
+      "T1_only_correct": 0,
+      "p_two_sided_exact": 1.0,
+      "rate_only_per_network": [
+       1,
+       0,
+       0,
+       0,
+       0
+      ],
+      "T1_only_per_network": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "networks_in_which_the_carriers_differ": [
+      0
+     ],
+     "diff_mean_T1_minus_rate": -0.0011494252873562871
+    },
+    "crowded": {
+     "n_per_network": [
+      26,
+      21,
+      28,
+      28,
+      22
+     ],
+     "n": 125,
+     "arms": {
+      "rate": {
+       "correct_per_network": [
+        21,
+        17,
+        26,
+        24,
+        20
+       ],
+       "accuracy_mean": 0.8624042624042623,
+       "accuracy_pooled": 0.864
+      },
+      "T1": {
+       "correct_per_network": [
+        26,
+        21,
+        28,
+        28,
+        22
+       ],
+       "accuracy_mean": 1.0,
+       "accuracy_pooled": 1.0
+      }
+     },
+     "discordant": {
+      "rate_only_correct": 0,
+      "T1_only_correct": 17,
+      "p_two_sided_exact": 1.52587890625e-05,
+      "rate_only_per_network": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "T1_only_per_network": [
+       5,
+       4,
+       2,
+       4,
+       2
+      ]
+     },
+     "networks_in_which_the_carriers_differ": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "diff_mean_T1_minus_rate": 0.13759573759573773
+    }
+   }
+  },
+  "L60": {
+   "n_scenes": 1000,
+   "arms": {
+    "rate": {
+     "n": 1000,
+     "median": 193.0,
+     "mean": 184.645,
+     "min": 57,
+     "max": 418,
+     "per_network_mean": [
+      174.01,
+      186.97,
+      185.185,
+      189.435,
+      187.625
+     ],
+     "per_network_median": [
+      184.5,
+      192.0,
+      192.0,
+      198.0,
+      193.0
+     ],
+     "accuracy_per_network": [
+      0.915,
+      0.99,
+      0.955,
+      0.975,
+      0.995
+     ],
+     "accuracy_mean": 0.966
+    },
+    "T1": {
+     "n": 1000,
+     "median": 211.0,
+     "mean": 197.378,
+     "min": 58,
+     "max": 434,
+     "per_network_mean": [
+      186.615,
+      197.825,
+      201.92,
+      201.2,
+      199.33
+     ],
+     "per_network_median": [
+      201.5,
+      211.5,
+      213.0,
+      214.0,
+      210.0
+     ],
+     "accuracy_per_network": [
+      0.945,
+      1.0,
+      0.985,
+      1.0,
+      1.0
+     ],
+     "accuracy_mean": 0.986
+    }
+   },
+   "paired": {
+    "n_scenes": 1000,
+    "diff_median": 10.0,
+    "diff_mean": 12.733,
+    "diff_min": -180,
+    "diff_max": 163,
+    "n_one_step_more": 864,
+    "n_one_step_fewer": 112,
+    "n_equal": 24,
+    "ratio_of_medians": 1.0932642487046633,
+    "ratio_of_means": 1.0689593544368923,
+    "ratio_of_medians_per_network": [
+     1.0921409214092141,
+     1.1015625,
+     1.109375,
+     1.0808080808080809,
+     1.0880829015544042
+    ],
+    "ratio_of_means_per_network": [
+     1.0724383656111718,
+     1.0580574423704336,
+     1.0903690903690904,
+     1.0621057354765486,
+     1.0623850766155896
+    ]
+   },
+   "separation": {
+    "separated": {
+     "n_per_network": [
+      159,
+      147,
+      158,
+      158,
+      162
+     ],
+     "n": 784,
+     "arms": {
+      "rate": {
+       "correct_per_network": [
+        149,
+        147,
+        158,
+        158,
+        162
+       ],
+       "accuracy_mean": 0.9874213836477989,
+       "accuracy_pooled": 0.9872448979591837
+      },
+      "T1": {
+       "correct_per_network": [
+        149,
+        147,
+        158,
+        158,
+        162
+       ],
+       "accuracy_mean": 0.9874213836477989,
+       "accuracy_pooled": 0.9872448979591837
+      }
+     },
+     "discordant": {
+      "rate_only_correct": 0,
+      "T1_only_correct": 0,
+      "p_two_sided_exact": 1.0,
+      "rate_only_per_network": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "T1_only_per_network": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "networks_in_which_the_carriers_differ": [],
+     "diff_mean_T1_minus_rate": 0.0
+    },
+    "crowded": {
+     "n_per_network": [
+      41,
+      53,
+      42,
+      42,
+      38
+     ],
+     "n": 216,
+     "arms": {
+      "rate": {
+       "correct_per_network": [
+        34,
+        51,
+        33,
+        37,
+        37
+       ],
+       "accuracy_mean": 0.8863766641638611,
+       "accuracy_pooled": 0.8888888888888888
+      },
+      "T1": {
+       "correct_per_network": [
+        40,
+        53,
+        39,
+        42,
+        38
+       ],
+       "accuracy_mean": 0.980836236933798,
+       "accuracy_pooled": 0.9814814814814815
+      }
+     },
+     "discordant": {
+      "rate_only_correct": 0,
+      "T1_only_correct": 20,
+      "p_two_sided_exact": 1.9073486328125e-06,
+      "rate_only_per_network": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "T1_only_per_network": [
+       6,
+       2,
+       6,
+       5,
+       1
+      ]
+     },
+     "networks_in_which_the_carriers_differ": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "diff_mean_T1_minus_rate": 0.09445957276993688
+    }
+   }
+  },
+  "L90": {
+   "n_scenes": 1000,
+   "arms": {
+    "rate": {
+     "n": 1000,
+     "median": 268.0,
+     "mean": 260.736,
+     "min": 71,
+     "max": 599,
+     "per_network_mean": [
+      238.1,
+      265.965,
+      267.735,
+      272.49,
+      259.39
+     ],
+     "per_network_median": [
+      243.5,
+      271.0,
+      272.0,
+      284.0,
+      270.0
+     ],
+     "accuracy_per_network": [
+      0.85,
+      0.96,
+      0.915,
+      0.945,
+      0.96
+     ],
+     "accuracy_mean": 0.9259999999999999
+    },
+    "T1": {
+     "n": 1000,
+     "median": 293.5,
+     "mean": 276.634,
+     "min": 55,
+     "max": 562,
+     "per_network_mean": [
+      251.315,
+      283.855,
+      285.2,
+      284.635,
+      278.165
+     ],
+     "per_network_median": [
+      262.0,
+      297.0,
+      301.5,
+      302.5,
+      300.5
+     ],
+     "accuracy_per_network": [
+      0.91,
+      1.0,
+      0.965,
+      1.0,
+      1.0
+     ],
+     "accuracy_mean": 0.975
+    }
+   },
+   "paired": {
+    "n_scenes": 1000,
+    "diff_median": 18.0,
+    "diff_mean": 15.898,
+    "diff_min": -312,
+    "diff_max": 227,
+    "n_one_step_more": 881,
+    "n_one_step_fewer": 102,
+    "n_equal": 17,
+    "ratio_of_medians": 1.0951492537313432,
+    "ratio_of_means": 1.0609735517918508,
+    "ratio_of_medians_per_network": [
+     1.0759753593429158,
+     1.0959409594095941,
+     1.1084558823529411,
+     1.0651408450704225,
+     1.112962962962963
+    ],
+    "ratio_of_means_per_network": [
+     1.0555018899622008,
+     1.067264489688493,
+     1.0652324126468335,
+     1.0445704429520348,
+     1.0723813562589153
+    ]
+   },
+   "separation": {
+    "separated": {
+     "n_per_network": [
+      102,
+      123,
+      117,
+      108,
+      112
+     ],
+     "n": 562,
+     "arms": {
+      "rate": {
+       "correct_per_network": [
+        95,
+        123,
+        117,
+        108,
+        112
+       ],
+       "accuracy_mean": 0.9862745098039216,
+       "accuracy_pooled": 0.9875444839857651
+      },
+      "T1": {
+       "correct_per_network": [
+        95,
+        123,
+        117,
+        108,
+        112
+       ],
+       "accuracy_mean": 0.9862745098039216,
+       "accuracy_pooled": 0.9875444839857651
+      }
+     },
+     "discordant": {
+      "rate_only_correct": 0,
+      "T1_only_correct": 0,
+      "p_two_sided_exact": 1.0,
+      "rate_only_per_network": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "T1_only_per_network": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "networks_in_which_the_carriers_differ": [],
+     "diff_mean_T1_minus_rate": 0.0
+    },
+    "crowded": {
+     "n_per_network": [
+      98,
+      77,
+      83,
+      92,
+      88
+     ],
+     "n": 438,
+     "arms": {
+      "rate": {
+       "correct_per_network": [
+        75,
+        69,
+        66,
+        81,
+        80
+       ],
+       "accuracy_mean": 0.8492232866288093,
+       "accuracy_pooled": 0.8470319634703196
+      },
+      "T1": {
+       "correct_per_network": [
+        87,
+        77,
+        76,
+        92,
+        88
+       ],
+       "accuracy_mean": 0.9606835505286451,
+       "accuracy_pooled": 0.958904109589041
+      }
+     },
+     "discordant": {
+      "rate_only_correct": 0,
+      "T1_only_correct": 49,
+      "p_two_sided_exact": 3.552713678800501e-15,
+      "rate_only_per_network": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "T1_only_per_network": [
+       12,
+       8,
+       10,
+       11,
+       8
+      ]
+     },
+     "networks_in_which_the_carriers_differ": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "diff_mean_T1_minus_rate": 0.11146026389983577
+    }
+   }
+  },
+  "L120": {
+   "n_scenes": 1000,
+   "arms": {
+    "rate": {
+     "n": 1000,
+     "median": 324.5,
+     "mean": 321.731,
+     "min": 88,
+     "max": 788,
+     "per_network_mean": [
+      288.605,
+      323.45,
+      329.385,
+      327.09,
+      340.125
+     ],
+     "per_network_median": [
+      299.5,
+      325.5,
+      330.5,
+      343.0,
+      341.0
+     ],
+     "accuracy_per_network": [
+      0.735,
+      0.935,
+      0.84,
+      0.94,
+      0.92
+     ],
+     "accuracy_mean": 0.874
+    },
+    "T1": {
+     "n": 1000,
+     "median": 363.0,
+     "mean": 343.05,
+     "min": 89,
+     "max": 733,
+     "per_network_mean": [
+      307.315,
+      345.64,
+      351.955,
+      354.935,
+      355.405
+     ],
+     "per_network_median": [
+      321.5,
+      367.0,
+      353.0,
+      379.0,
+      379.5
+     ],
+     "accuracy_per_network": [
+      0.795,
+      1.0,
+      0.905,
+      1.0,
+      1.0
+     ],
+     "accuracy_mean": 0.9400000000000001
+    }
+   },
+   "paired": {
+    "n_scenes": 1000,
+    "diff_median": 24.0,
+    "diff_mean": 21.319,
+    "diff_min": -372,
+    "diff_max": 295,
+    "n_one_step_more": 893,
+    "n_one_step_fewer": 104,
+    "n_equal": 3,
+    "ratio_of_medians": 1.11864406779661,
+    "ratio_of_means": 1.0662634312515735,
+    "ratio_of_medians_per_network": [
+     1.0734557595993321,
+     1.1274961597542243,
+     1.0680786686838124,
+     1.1049562682215743,
+     1.1129032258064515
+    ],
+    "ratio_of_means_per_network": [
+     1.0648290916650784,
+     1.06860411191838,
+     1.068521638811725,
+     1.0851294750680243,
+     1.0449246600514517
+    ]
+   },
+   "separation": {
+    "separated": {
+     "n_per_network": [
+      62,
+      75,
+      75,
+      93,
+      64
+     ],
+     "n": 369,
+     "arms": {
+      "rate": {
+       "correct_per_network": [
+        49,
+        75,
+        75,
+        93,
+        64
+       ],
+       "accuracy_mean": 0.9580645161290322,
+       "accuracy_pooled": 0.964769647696477
+      },
+      "T1": {
+       "correct_per_network": [
+        48,
+        75,
+        75,
+        93,
+        64
+       ],
+       "accuracy_mean": 0.9548387096774194,
+       "accuracy_pooled": 0.962059620596206
+      }
+     },
+     "discordant": {
+      "rate_only_correct": 1,
+      "T1_only_correct": 0,
+      "p_two_sided_exact": 1.0,
+      "rate_only_per_network": [
+       1,
+       0,
+       0,
+       0,
+       0
+      ],
+      "T1_only_per_network": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "networks_in_which_the_carriers_differ": [
+      0
+     ],
+     "diff_mean_T1_minus_rate": -0.003225806451612856
+    },
+    "crowded": {
+     "n_per_network": [
+      138,
+      125,
+      125,
+      107,
+      136
+     ],
+     "n": 631,
+     "arms": {
+      "rate": {
+       "correct_per_network": [
+        98,
+        112,
+        93,
+        95,
+        120
+       ],
+       "accuracy_mean": 0.8240696672004845,
+       "accuracy_pooled": 0.820919175911252
+      },
+      "T1": {
+       "correct_per_network": [
+        111,
+        125,
+        106,
+        107,
+        136
+       ],
+       "accuracy_mean": 0.9304695652173913,
+       "accuracy_pooled": 0.9270998415213946
+      }
+     },
+     "discordant": {
+      "rate_only_correct": 0,
+      "T1_only_correct": 67,
+      "p_two_sided_exact": 1.3552527156068805e-20,
+      "rate_only_per_network": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "T1_only_per_network": [
+       13,
+       13,
+       13,
+       12,
+       16
+      ]
+     },
+     "networks_in_which_the_carriers_differ": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "diff_mean_T1_minus_rate": 0.10639989801690686
+    }
+   }
+  },
+  "L150": {
+   "n_scenes": 1000,
+   "arms": {
+    "rate": {
+     "n": 1000,
+     "median": 369.0,
+     "mean": 376.311,
+     "min": 101,
+     "max": 948,
+     "per_network_mean": [
+      324.365,
+      385.91,
+      392.105,
+      386.7,
+      392.475
+     ],
+     "per_network_median": [
+      311.0,
+      370.5,
+      382.0,
+      388.0,
+      382.0
+     ],
+     "accuracy_per_network": [
+      0.745,
+      0.86,
+      0.825,
+      0.875,
+      0.895
+     ],
+     "accuracy_mean": 0.8400000000000001
+    },
+    "T1": {
+     "n": 1000,
+     "median": 396.5,
+     "mean": 388.805,
+     "min": 112,
+     "max": 904,
+     "per_network_mean": [
+      345.185,
+      404.31,
+      411.51,
+      384.925,
+      398.095
+     ],
+     "per_network_median": [
+      343.5,
+      417.0,
+      405.0,
+      393.5,
+      407.5
+     ],
+     "accuracy_per_network": [
+      0.83,
+      1.0,
+      0.885,
+      1.0,
+      1.0
+     ],
+     "accuracy_mean": 0.943
+    }
+   },
+   "paired": {
+    "n_scenes": 1000,
+    "diff_median": 28.0,
+    "diff_mean": 12.494,
+    "diff_min": -498,
+    "diff_max": 321,
+    "n_one_step_more": 832,
+    "n_one_step_fewer": 166,
+    "n_equal": 2,
+    "ratio_of_medians": 1.0745257452574526,
+    "ratio_of_means": 1.033201261722352,
+    "ratio_of_medians_per_network": [
+     1.1045016077170418,
+     1.125506072874494,
+     1.0602094240837696,
+     1.0141752577319587,
+     1.0667539267015707
+    ],
+    "ratio_of_means_per_network": [
+     1.0641869498867016,
+     1.0476795107667591,
+     1.0494892949592582,
+     0.9954098784587536,
+     1.0143193834002167
+    ]
+   },
+   "separation": {
+    "separated": {
+     "n_per_network": [
+      32,
+      41,
+      28,
+      39,
+      42
+     ],
+     "n": 182,
+     "arms": {
+      "rate": {
+       "correct_per_network": [
+        26,
+        41,
+        28,
+        39,
+        42
+       ],
+       "accuracy_mean": 0.9625,
+       "accuracy_pooled": 0.967032967032967
+      },
+      "T1": {
+       "correct_per_network": [
+        26,
+        41,
+        28,
+        39,
+        42
+       ],
+       "accuracy_mean": 0.9625,
+       "accuracy_pooled": 0.967032967032967
+      }
+     },
+     "discordant": {
+      "rate_only_correct": 0,
+      "T1_only_correct": 0,
+      "p_two_sided_exact": 1.0,
+      "rate_only_per_network": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "T1_only_per_network": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "networks_in_which_the_carriers_differ": [],
+     "diff_mean_T1_minus_rate": 0.0
+    },
+    "crowded": {
+     "n_per_network": [
+      168,
+      159,
+      172,
+      161,
+      158
+     ],
+     "n": 818,
+     "arms": {
+      "rate": {
+       "correct_per_network": [
+        123,
+        131,
+        137,
+        136,
+        137
+       ],
+       "accuracy_mean": 0.8128725921216725,
+       "accuracy_pooled": 0.8117359413202934
+      },
+      "T1": {
+       "correct_per_network": [
+        140,
+        159,
+        149,
+        161,
+        158
+       ],
+       "accuracy_mean": 0.939922480620155,
+       "accuracy_pooled": 0.9376528117359413
+      }
+     },
+     "discordant": {
+      "rate_only_correct": 0,
+      "T1_only_correct": 103,
+      "p_two_sided_exact": 1.9721522630525295e-31,
+      "rate_only_per_network": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "T1_only_per_network": [
+       17,
+       28,
+       12,
+       25,
+       21
+      ]
+     },
+     "networks_in_which_the_carriers_differ": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "diff_mean_T1_minus_rate": 0.12704988849848253
+    }
+   }
+  }
+ },
+ "status": "PASS",
+ "paired_summary": {
+  "diff_median": [
+   3.0,
+   10.0,
+   18.0,
+   24.0,
+   28.0
+  ],
+  "diff_mean": [
+   3.262,
+   12.733,
+   15.898,
+   21.319,
+   12.494
+  ],
+  "n_one_step_more": [
+   645,
+   864,
+   881,
+   893,
+   832
+  ],
+  "ratio_of_medians": [
+   1.0360360360360361,
+   1.0932642487046633,
+   1.0951492537313432,
+   1.11864406779661,
+   1.0745257452574526
+  ],
+  "ratio_of_means": [
+   1.0311375416424051,
+   1.0689593544368923,
+   1.0609735517918508,
+   1.0662634312515735,
+   1.033201261722352
+  ]
+ },
+ "n_checks": 525,
+ "n_failed": 0
+}

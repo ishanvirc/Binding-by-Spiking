@@ -1,0 +1,120 @@
+{
+ "rule": {
+  "length": 7,
+  "grid": 36,
+  "solvable_at_pixels": 2,
+  "min_curve_separation": 3,
+  "min_ratio_target_over_distractor": 1.4,
+  "window": 10,
+  "draws_per_seed": 4000
+ },
+ "per_seed": [
+  {
+   "seed": 0,
+   "found": false,
+   "counts_over_all_draws": {
+    "draws": 4000,
+    "solvable": 3942,
+    "and_separated": 3841,
+    "and_misleading_by_the_factor": 4,
+    "and_in_one_window": 0
+   }
+  },
+  {
+   "seed": 1,
+   "found": true,
+   "draw_index": 2189,
+   "counts_up_to_selection": {
+    "draws": 2190,
+    "solvable": 2154,
+    "and_separated": 2091,
+    "and_misleading_by_the_factor": 2,
+    "and_in_one_window": 1
+   },
+   "cue": [
+    6,
+    21
+   ],
+   "target_endpoint": [
+    8,
+    17
+   ],
+   "distractor_endpoint": [
+    3,
+    20
+   ],
+   "target_path": [
+    [
+     6,
+     21
+    ],
+    [
+     6,
+     20
+    ],
+    [
+     6,
+     19
+    ],
+    [
+     7,
+     19
+    ],
+    [
+     7,
+     18
+    ],
+    [
+     8,
+     18
+    ],
+    [
+     8,
+     17
+    ]
+   ],
+   "distractor_path": [
+    [
+     0,
+     23
+    ],
+    [
+     0,
+     22
+    ],
+    [
+     1,
+     22
+    ],
+    [
+     1,
+     21
+    ],
+    [
+     2,
+     21
+    ],
+    [
+     3,
+     21
+    ],
+    [
+     3,
+     20
+    ]
+   ],
+   "cue_to_distractor_endpoint": 3.1622776601683795,
+   "cue_to_target_endpoint": 4.47213595499958,
+   "ratio": 1.414213562373095,
+   "min_curve_separation": 3,
+   "window_rows": [
+    0,
+    9
+   ],
+   "window_columns": [
+    16,
+    25
+   ]
+  }
+ ]
+}

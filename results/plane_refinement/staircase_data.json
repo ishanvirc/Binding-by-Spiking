@@ -1,0 +1,321 @@
+{
+ "unit": {
+  "V_th": 0.5,
+  "T_sub": 6
+ },
+ "levels": [
+  {
+   "beta": 0.05,
+   "r_k": [
+    1.0,
+    1.0025,
+    1.0501,
+    2.0025,
+    2.0501,
+    2.0526
+   ]
+  },
+  {
+   "beta": 0.07,
+   "r_k": [
+    1.0,
+    1.0049,
+    1.0703,
+    2.0049,
+    2.0704,
+    2.0753
+   ]
+  },
+  {
+   "beta": 0.1,
+   "r_k": [
+    1.0,
+    1.01,
+    1.101,
+    2.0101,
+    2.1011,
+    2.1111
+   ]
+  },
+  {
+   "beta": 0.15,
+   "r_k": [
+    1.0,
+    1.0225,
+    1.1534,
+    2.023,
+    2.1539,
+    2.1764
+   ]
+  },
+  {
+   "beta": 0.2,
+   "r_k": [
+    1.0,
+    1.04,
+    1.208,
+    2.0416,
+    2.2096,
+    2.2496
+   ]
+  },
+  {
+   "beta": 0.25,
+   "r_k": [
+    1.0,
+    1.0625,
+    1.2656,
+    2.0664,
+    2.2695,
+    2.332
+   ]
+  },
+  {
+   "beta": 0.3,
+   "r_k": [
+    1.0,
+    1.09,
+    1.327,
+    2.0981,
+    2.3351,
+    2.4251
+   ]
+  },
+  {
+   "beta": 0.35,
+   "r_k": [
+    1.0,
+    1.1225,
+    1.3929,
+    2.1375,
+    2.4079,
+    2.5304
+   ]
+  },
+  {
+   "beta": 0.4,
+   "r_k": [
+    1.0,
+    1.16,
+    1.464,
+    2.1856,
+    2.4896,
+    2.6496
+   ]
+  },
+  {
+   "beta": 0.5,
+   "r_k": [
+    1.0,
+    1.25,
+    1.625,
+    2.3125,
+    2.6875,
+    2.9375
+   ]
+  },
+  {
+   "beta": 0.6,
+   "r_k": [
+    1.0,
+    1.36,
+    1.816,
+    2.4896,
+    2.9792,
+    3.3056
+   ]
+  },
+  {
+   "beta": 0.7,
+   "r_k": [
+    1.0,
+    1.49,
+    2.043,
+    2.833,
+    3.4301,
+    3.7731
+   ]
+  },
+  {
+   "beta": 0.75,
+   "r_k": [
+    1.0,
+    1.5625,
+    2.1719,
+    2.9844,
+    3.6289,
+    4.0508
+   ]
+  },
+  {
+   "beta": 0.8,
+   "r_k": [
+    1.0,
+    1.64,
+    2.312,
+    3.152,
+    3.8496,
+    4.3616
+   ]
+  },
+  {
+   "beta": 0.85,
+   "r_k": [
+    1.0,
+    1.7225,
+    2.4641,
+    3.3366,
+    4.1523,
+    4.7086
+   ]
+  },
+  {
+   "beta": 0.9,
+   "r_k": [
+    1.0,
+    1.81,
+    2.629,
+    3.539,
+    4.439,
+    5.0951
+   ]
+  },
+  {
+   "beta": 1.0,
+   "r_k": [
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0
+   ]
+  }
+ ],
+ "crossings": [
+  {
+   "beta": 0.05,
+   "r_star": 3.4246,
+   "bracket_low_exclusive": 3.4,
+   "bracket_high_inclusive": 3.5,
+   "n_points": 14,
+   "indeterminate": []
+  },
+  {
+   "beta": 0.1,
+   "r_star": 3.4246,
+   "bracket_low_exclusive": 3.4,
+   "bracket_high_inclusive": 3.5,
+   "n_points": 12,
+   "indeterminate": []
+  },
+  {
+   "beta": 0.15,
+   "r_star": 3.4481,
+   "bracket_low_exclusive": 3.4,
+   "bracket_high_inclusive": 3.5,
+   "n_points": 14,
+   "indeterminate": []
+  },
+  {
+   "beta": 0.2,
+   "r_star": 3.5431,
+   "bracket_low_exclusive": 3.5,
+   "bracket_high_inclusive": 3.6,
+   "n_points": 12,
+   "indeterminate": []
+  },
+  {
+   "beta": 0.25,
+   "r_star": 3.5579,
+   "bracket_low_exclusive": 3.5,
+   "bracket_high_inclusive": 3.6,
+   "n_points": 14,
+   "indeterminate": []
+  },
+  {
+   "beta": 0.3,
+   "r_star": 3.6434,
+   "bracket_low_exclusive": 3.6,
+   "bracket_high_inclusive": 3.7,
+   "n_points": 8,
+   "indeterminate": []
+  },
+  {
+   "beta": 0.35,
+   "r_star": 3.7431,
+   "bracket_low_exclusive": 3.7,
+   "bracket_high_inclusive": 3.8,
+   "n_points": 14,
+   "indeterminate": []
+  },
+  {
+   "beta": 0.4,
+   "r_star": 3.8882,
+   "bracket_low_exclusive": 3.8,
+   "bracket_high_inclusive": 4.0,
+   "n_points": 8,
+   "indeterminate": [
+    3.9
+   ]
+  },
+  {
+   "beta": 0.5,
+   "r_star": 4.1614,
+   "bracket_low_exclusive": 4.1,
+   "bracket_high_inclusive": 4.2,
+   "n_points": 12,
+   "indeterminate": []
+  },
+  {
+   "beta": 0.6,
+   "r_star": 4.543,
+   "bracket_low_exclusive": 4.5,
+   "bracket_high_inclusive": 4.6,
+   "n_points": 12,
+   "indeterminate": []
+  },
+  {
+   "beta": 0.75,
+   "r_star": 5.258,
+   "bracket_low_exclusive": 5.2,
+   "bracket_high_inclusive": 5.3,
+   "n_points": 20,
+   "indeterminate": [
+    5.25
+   ]
+  },
+  {
+   "beta": 0.85,
+   "r_star": 5.8747,
+   "bracket_low_exclusive": 5.8,
+   "bracket_high_inclusive": 5.9,
+   "n_points": 17,
+   "indeterminate": []
+  },
+  {
+   "beta": 0.9,
+   "r_star": 6.2039,
+   "bracket_low_exclusive": 6.1,
+   "bracket_high_inclusive": 6.3,
+   "n_points": 17,
+   "indeterminate": [
+    6.2
+   ]
+  },
+  {
+   "beta": 1.0,
+   "r_star": 6.9147,
+   "bracket_low_exclusive": 6.8,
+   "bracket_high_inclusive": 7.0,
+   "n_points": 20,
+   "indeterminate": [
+    6.9
+   ]
+  }
+ ],
+ "sources": [
+  "src/mvbasnn/rate_loop/loop_neuron.py",
+  "results/plane_refinement/plane_data.json"
+ ]
+}

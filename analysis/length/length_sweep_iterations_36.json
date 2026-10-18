@@ -1,0 +1,250 @@
+{
+ "produced_by": "analysis/length/length_sweep_iterations_36.py",
+ "inputs": [
+  "nec_cuda_adaptive.json",
+  "nec_cuda_capped116.json",
+  "p1_ad_L030_s012.json",
+  "p1_ad_L030_s34.json",
+  "p1_ad_L060_s0.json",
+  "p1_ad_L060_s1.json",
+  "p1_ad_L060_s2.json",
+  "p1_ad_L060_s3.json",
+  "p1_ad_L060_s4.json",
+  "p1_ad_L090_s0.json",
+  "p1_ad_L090_s1.json",
+  "p1_ad_L090_s2.json",
+  "p1_ad_L090_s3.json",
+  "p1_ad_L090_s4.json",
+  "p1_ad_L120_s0.json",
+  "p1_ad_L120_s1.json",
+  "p1_ad_L120_s2.json",
+  "p1_ad_L120_s3.json",
+  "p1_ad_L120_s4.json",
+  "p1_ad_L150_s0.json",
+  "p1_ad_L150_s1.json",
+  "p1_ad_L150_s2.json",
+  "p1_ad_L150_s3.json",
+  "p1_ad_L150_s4.json",
+  "p1_cap_s0.json",
+  "p1_cap_s1.json",
+  "p1_cap_s2.json",
+  "p1_cap_s3.json",
+  "p1_cap_s4.json",
+  "p2_L030_cap2400.json",
+  "p2_L060_s0_cap2400.json",
+  "p2_L060_s1_cap2400.json",
+  "p2_L060_s2_cap2400.json",
+  "p2_L060_s3_cap2400.json",
+  "p2_L060_s4_cap2400.json",
+  "p2_L090_s0_cap2400.json",
+  "p2_L090_s1_cap2400.json",
+  "p2_L090_s2_cap2400.json",
+  "p2_L090_s3_cap2400.json",
+  "p2_L090_s4_cap2400.json",
+  "p2_L120_s0_cap2400.json",
+  "p2_L120_s1_cap2400.json",
+  "p2_L120_s2_cap2400.json",
+  "p2_L120_s3_cap2400.json",
+  "p2_L120_s4_cap2400.json",
+  "p2_L150_s0_cap2400.json",
+  "p2_L150_s1_cap2400.json",
+  "p2_L150_s2_cap2400.json",
+  "p2_L150_s3_cap2400.json",
+  "p2_L150_s4_cap2400.json"
+ ],
+ "lengths": [
+  30,
+  60,
+  90,
+  120,
+  150
+ ],
+ "networks": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "arms": {
+  "rate": {
+   "all_scenes": {
+    "n_scenes": 5000,
+    "spearman_rho": 0.7773511049154286,
+    "slope_iterations_per_cell": 2.2672866666665903,
+    "intercept": 45.58100000000687
+   },
+   "correct_scenes": {
+    "n_scenes": 4588,
+    "spearman_rho": 0.7801075173576675,
+    "slope_iterations_per_cell": 2.145481093820747,
+    "intercept": 49.663464140766166
+   },
+   "by_length": {
+    "L30": {
+     "n": 1000,
+     "median": 111.0,
+     "mean": 104.761,
+     "min": 36,
+     "max": 232,
+     "per_network_mean": {
+      "0": 100.555,
+      "1": 105.015,
+      "2": 105.85,
+      "3": 105.645,
+      "4": 106.74
+     }
+    },
+    "L60": {
+     "n": 1000,
+     "median": 193.0,
+     "mean": 184.645,
+     "min": 57,
+     "max": 418,
+     "per_network_mean": {
+      "0": 174.01,
+      "1": 186.97,
+      "2": 185.185,
+      "3": 189.435,
+      "4": 187.625
+     }
+    },
+    "L90": {
+     "n": 1000,
+     "median": 268.0,
+     "mean": 260.736,
+     "min": 71,
+     "max": 599,
+     "per_network_mean": {
+      "0": 238.1,
+      "1": 265.965,
+      "2": 267.735,
+      "3": 272.49,
+      "4": 259.39
+     }
+    },
+    "L120": {
+     "n": 1000,
+     "median": 324.5,
+     "mean": 321.731,
+     "min": 88,
+     "max": 788,
+     "per_network_mean": {
+      "0": 288.605,
+      "1": 323.45,
+      "2": 329.385,
+      "3": 327.09,
+      "4": 340.125
+     }
+    },
+    "L150": {
+     "n": 1000,
+     "median": 369.0,
+     "mean": 376.311,
+     "min": 101,
+     "max": 948,
+     "per_network_mean": {
+      "0": 324.365,
+      "1": 385.91,
+      "2": 392.105,
+      "3": 386.7,
+      "4": 392.475
+     }
+    }
+   },
+   "mean_rose_at_every_step": true,
+   "median_rose_at_every_step": true
+  },
+  "spiking_all_loci_A3": {
+   "all_scenes": {
+    "n_scenes": 5000,
+    "spearman_rho": 0.8124242985661028,
+    "slope_iterations_per_cell": 6.4045499999997215,
+    "intercept": 123.55510000002505
+   },
+   "correct_scenes": {
+    "n_scenes": 4847,
+    "spearman_rho": 0.8164155719114113,
+    "slope_iterations_per_cell": 6.421192008681782,
+    "intercept": 122.61557417159702
+   },
+   "by_length": {
+    "L30": {
+     "n": 1000,
+     "median": 297.0,
+     "mean": 282.005,
+     "min": 83,
+     "max": 364,
+     "per_network_mean": {
+      "0": 267.73,
+      "1": 285.31,
+      "2": 286.845,
+      "3": 282.69,
+      "4": 287.45
+     }
+    },
+    "L60": {
+     "n": 1000,
+     "median": 566.0,
+     "mean": 523.928,
+     "min": 122,
+     "max": 663,
+     "per_network_mean": {
+      "0": 483.85,
+      "1": 527.04,
+      "2": 531.875,
+      "3": 539.25,
+      "4": 537.625
+     }
+    },
+    "L90": {
+     "n": 1000,
+     "median": 777.0,
+     "mean": 730.566,
+     "min": 137,
+     "max": 987,
+     "per_network_mean": {
+      "0": 651.01,
+      "1": 751.21,
+      "2": 762.165,
+      "3": 752.72,
+      "4": 735.725
+     }
+    },
+    "L120": {
+     "n": 1000,
+     "median": 971.5,
+     "mean": 917.345,
+     "min": 230,
+     "max": 1316,
+     "per_network_mean": {
+      "0": 807.44,
+      "1": 931.01,
+      "2": 937.57,
+      "3": 954.625,
+      "4": 956.08
+     }
+    },
+    "L150": {
+     "n": 1000,
+     "median": 1085.0,
+     "mean": 1045.979,
+     "min": 280,
+     "max": 1585,
+     "per_network_mean": {
+      "0": 934.43,
+      "1": 1084.6,
+      "2": 1077.645,
+      "3": 1057.46,
+      "4": 1075.76
+     }
+    }
+   },
+   "mean_rose_at_every_step": true,
+   "median_rose_at_every_step": true
+  }
+ },
+ "status": "PASS",
+ "n_checks": 50,
+ "n_failed": 0
+}

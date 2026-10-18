@@ -1,0 +1,164 @@
+{
+  "grid": 66,
+  "compute": 330,
+  "cap_t_max": 1316,
+  "device": "cuda",
+  "settle_rel": 0.001,
+  "min_sep_gt": 2,
+  "elem": 5,
+  "fixed_iters": null,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "stage_B": {
+    "lengths": [
+      30,
+      60,
+      90,
+      120,
+      150
+    ],
+    "n_each": 100,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "by_length": [
+      {
+        "len": 30,
+        "n_mislead": 100,
+        "gen_attempts": 2476,
+        "crit1_per_seed": {
+          "0": 1.0,
+          "1": 1.0,
+          "2": 1.0
+        },
+        "iters_per_seed": {
+          "0": 116.0,
+          "1": 115.5,
+          "2": 115.0
+        },
+        "crit1_mean": 1.0,
+        "crit1_min_seed": 1.0,
+        "median_iters": 115.5
+      },
+      {
+        "len": 60,
+        "n_mislead": 100,
+        "gen_attempts": 1044,
+        "crit1_per_seed": {
+          "0": 1.0,
+          "1": 1.0,
+          "2": 1.0
+        },
+        "iters_per_seed": {
+          "0": 212.0,
+          "1": 213.5,
+          "2": 210.5
+        },
+        "crit1_mean": 1.0,
+        "crit1_min_seed": 1.0,
+        "median_iters": 212.0
+      },
+      {
+        "len": 90,
+        "n_mislead": 100,
+        "gen_attempts": 593,
+        "crit1_per_seed": {
+          "0": 0.98,
+          "1": 1.0,
+          "2": 1.0
+        },
+        "iters_per_seed": {
+          "0": 283.0,
+          "1": 290.5,
+          "2": 283.0
+        },
+        "crit1_mean": 0.9933,
+        "crit1_min_seed": 0.98,
+        "median_iters": 283.0
+      },
+      {
+        "len": 120,
+        "n_mislead": 100,
+        "gen_attempts": 483,
+        "crit1_per_seed": {
+          "0": 0.95,
+          "1": 1.0,
+          "2": 1.0
+        },
+        "iters_per_seed": {
+          "0": 365.0,
+          "1": 379.5,
+          "2": 370.5
+        },
+        "crit1_mean": 0.9833,
+        "crit1_min_seed": 0.95,
+        "median_iters": 370.5
+      },
+      {
+        "len": 150,
+        "n_mislead": 100,
+        "gen_attempts": 521,
+        "crit1_per_seed": {
+          "0": 0.92,
+          "1": 1.0,
+          "2": 1.0
+        },
+        "iters_per_seed": {
+          "0": 430.0,
+          "1": 469.0,
+          "2": 445.5
+        },
+        "crit1_mean": 0.9733,
+        "crit1_min_seed": 0.92,
+        "median_iters": 445.5
+      }
+    ],
+    "plateau_check_len": 150,
+    "crit1_vs_budget": [
+      {
+        "budget": 219,
+        "crit1": 0.53,
+        "n": 100
+      },
+      {
+        "budget": 438,
+        "crit1": 0.71,
+        "n": 100
+      },
+      {
+        "budget": 657,
+        "crit1": 0.92,
+        "n": 100
+      },
+      {
+        "budget": 877,
+        "crit1": 0.92,
+        "n": 100
+      },
+      {
+        "budget": 1096,
+        "crit1": 0.92,
+        "n": 100
+      },
+      {
+        "budget": 1316,
+        "crit1": 0.92,
+        "n": 100
+      }
+    ],
+    "len30_baseline": 1.0,
+    "holds_baseline_to_long": true,
+    "crit1_plateaued": true
+  },
+  "derisk_summary": {
+    "stage_A_field_reaches_far": null,
+    "stage_A_any_still_rising": null,
+    "stage_B_holds_baseline_to_long": true,
+    "stage_B_plateaued": true
+  }
+}

@@ -1,0 +1,1668 @@
+{
+ "summary": {
+  "n_points": 194,
+  "n_rows": 14,
+  "fail": 100,
+  "pass": 90,
+  "indeterminate": 4,
+  "failures_at_zero": 85,
+  "failures_with_1_to_203": 15,
+  "phase_files": [
+   "results/plane_refinement/beta_r_plane_D1.json",
+   "results/plane_refinement/beta_r_plane_D2a.json",
+   "results/plane_refinement/beta_r_plane_D2b.json",
+   "results/plane_refinement/beta_r_plane_D3.json",
+   "results/plane_refinement/beta_r_plane_D4a.json",
+   "results/plane_refinement/beta_r_plane_D4b.json",
+   "results/plane_refinement/beta_r_plane_D4c.json"
+  ]
+ },
+ "rows": [
+  {
+   "beta": 0.05,
+   "n_points": 14,
+   "r_star": 3.4246,
+   "interpolated_between": [
+    [
+     3.4,
+     203
+    ],
+    [
+     3.5,
+     597
+    ]
+   ],
+   "bracket_low_exclusive": 3.4,
+   "bracket_high_inclusive": 3.5,
+   "indeterminate": [],
+   "points": [
+    {
+     "r": 1.0,
+     "wins": 0,
+     "n": 600,
+     "phase": "A",
+     "verdict": "fail"
+    },
+    {
+     "r": 2.0,
+     "wins": 0,
+     "n": 600,
+     "phase": "A",
+     "verdict": "fail"
+    },
+    {
+     "r": 2.8,
+     "wins": 0,
+     "n": 600,
+     "phase": "A",
+     "verdict": "fail"
+    },
+    {
+     "r": 3.0,
+     "wins": 0,
+     "n": 600,
+     "phase": "D1",
+     "verdict": "fail"
+    },
+    {
+     "r": 3.2,
+     "wins": 0,
+     "n": 600,
+     "phase": "D1",
+     "verdict": "fail"
+    },
+    {
+     "r": 3.4,
+     "wins": 203,
+     "n": 600,
+     "phase": "A",
+     "verdict": "fail"
+    },
+    {
+     "r": 3.5,
+     "wins": 597,
+     "n": 600,
+     "phase": "B",
+     "verdict": "pass"
+    },
+    {
+     "r": 3.6,
+     "wins": 595,
+     "n": 600,
+     "phase": "B",
+     "verdict": "pass"
+    },
+    {
+     "r": 3.7,
+     "wins": 597,
+     "n": 600,
+     "phase": "B",
+     "verdict": "pass"
+    },
+    {
+     "r": 3.8,
+     "wins": 597,
+     "n": 600,
+     "phase": "A",
+     "verdict": "pass"
+    },
+    {
+     "r": 4.2,
+     "wins": 596,
+     "n": 600,
+     "phase": "A",
+     "verdict": "pass"
+    },
+    {
+     "r": 5.0,
+     "wins": 594,
+     "n": 600,
+     "phase": "A",
+     "verdict": "pass"
+    },
+    {
+     "r": 6.0,
+     "wins": 594,
+     "n": 600,
+     "phase": "A",
+     "verdict": "pass"
+    },
+    {
+     "r": 8.0,
+     "wins": 593,
+     "n": 600,
+     "phase": "A",
+     "verdict": "pass"
+    }
+   ]
+  },
+  {
+   "beta": 0.1,
+   "n_points": 12,
+   "r_star": 3.4246,
+   "interpolated_between": [
+    [
+     3.4,
+     203
+    ],
+    [
+     3.5,
+     597
+    ]
+   ],
+   "bracket_low_exclusive": 3.4,
+   "bracket_high_inclusive": 3.5,
+   "indeterminate": [],
+   "points": [
+    {
+     "r": 1.0,
+     "wins": 0,
+     "n": 600,
+     "phase": "A",
+     "verdict": "fail"
+    },
+    {
+     "r": 2.0,
+     "wins": 0,
+     "n": 600,
+     "phase": "A",
+     "verdict": "fail"
+    },
+    {
+     "r": 2.8,
+     "wins": 0,
+     "n": 600,
+     "phase": "A",
+     "verdict": "fail"
+    },
+    {
+     "r": 3.4,
+     "wins": 203,
+     "n": 600,
+     "phase": "A",
+     "verdict": "fail"
+    },
+    {
+     "r": 3.5,
+     "wins": 597,
+     "n": 600,
+     "phase": "B",
+     "verdict": "pass"
+    },
+    {
+     "r": 3.6,
+     "wins": 595,
+     "n": 600,
+     "phase": "B",
+     "verdict": "pass"
+    },
+    {
+     "r": 3.7,
+     "wins": 597,
+     "n": 600,
+     "phase": "B",
+     "verdict": "pass"
+    },
+    {
+     "r": 3.8,
+     "wins": 597,
+     "n": 600,
+     "phase": "A",
+     "verdict": "pass"
+    },
+    {
+     "r": 4.2,
+     "wins": 597,
+     "n": 600,
+     "phase": "A",
+     "verdict": "pass"
+    },
+    {
+     "r": 5.0,
+     "wins": 594,
+     "n": 600,
+     "phase": "A",
+     "verdict": "pass"
+    },
+    {
+     "r": 6.0,
+     "wins": 594,
+     "n": 600,
+     "phase": "A",
+     "verdict": "pass"
+    },
+    {
+     "r": 8.0,
+     "wins": 593,
+     "n": 600,
+     "phase": "A",
+     "verdict": "pass"
+    }
+   ]
+  },
+  {
+   "beta": 0.15,
+   "n_points": 14,
+   "r_star": 3.4481,
+   "interpolated_between": [
+    [
+     3.4,
+     25
+    ],
+    [
+     3.5,
+     597
+    ]
+   ],
+   "bracket_low_exclusive": 3.4,
+   "bracket_high_inclusive": 3.5,
+   "indeterminate": [],
+   "points": [
+    {
+     "r": 1.0,
+     "wins": 0,
+     "n": 600,
+     "phase": "A",
+     "verdict": "fail"
+    },
+    {
+     "r": 2.0,
+     "wins": 0,
+     "n": 600,
+     "phase": "A",
+     "verdict": "fail"
+    },
+    {
+     "r": 2.8,
+     "wins": 0,
+     "n": 600,
+     "phase": "A",
+     "verdict": "fail"
+    },
+    {
+     "r": 3.0,
+     "wins": 0,
+     "n": 600,
+     "phase": "D1",
+     "verdict": "fail"
+    },
+    {
+     "r": 3.2,
+     "wins": 0,
+     "n": 600,
+     "phase": "D1",
+     "verdict": "fail"
+    },
+    {
+     "r": 3.4,
+     "wins": 25,
+     "n": 600,
+     "phase": "A",
+     "verdict": "fail"
+    },
+    {
+     "r": 3.5,
+     "wins": 597,
+     "n": 600,
+     "phase": "B",
+     "verdict": "pass"
+    },
+    {
+     "r": 3.6,
+     "wins": 595,
+     "n": 600,
+     "phase": "B",
+     "verdict": "pass"
+    },
+    {
+     "r": 3.7,
+     "wins": 597,
+     "n": 600,
+     "phase": "B",
+     "verdict": "pass"
+    },
+    {
+     "r": 3.8,
+     "wins": 597,
+     "n": 600,
+     "phase": "A",
+     "verdict": "pass"
+    },
+    {
+     "r": 4.2,
+     "wins": 597,
+     "n": 600,
+     "phase": "A",
+     "verdict": "pass"
+    },
+    {
+     "r": 5.0,
+     "wins": 594,
+     "n": 600,
+     "phase": "A",
+     "verdict": "pass"
+    },
+    {
+     "r": 6.0,
+     "wins": 594,
+     "n": 600,
+     "phase": "A",
+     "verdict": "pass"
+    },
+    {
+     "r": 8.0,
+     "wins": 593,
+     "n": 600,
+     "phase": "A",
+     "verdict": "pass"
+    }
+   ]
+  },
+  {
+   "beta": 0.2,
+   "n_points": 12,
+   "r_star": 3.5431,
+   "interpolated_between": [
+    [
+     3.5,
+     77
+    ],
+    [
+     3.6,
+     595
+    ]
+   ],
+   "bracket_low_exclusive": 3.5,
+   "bracket_high_inclusive": 3.6,
+   "indeterminate": [],
+   "points": [
+    {
+     "r": 1.0,
+     "wins": 0,
+     "n": 600,
+     "phase": "A",
+     "verdict": "fail"
+    },
+    {
+     "r": 2.0,
+     "wins": 0,
+     "n": 600,
+     "phase": "A",
+     "verdict": "fail"
+    },
+    {
+     "r": 2.8,
+     "wins": 0,
+     "n": 600,
+     "phase": "A",
+     "verdict": "fail"
+    },
+    {
+     "r": 3.4,
+     "wins": 1,
+     "n": 600,
+     "phase": "A",
+     "verdict": "fail"
+    },
+    {
+     "r": 3.5,
+     "wins": 77,
+     "n": 600,
+     "phase": "B",
+     "verdict": "fail"
+    },
+    {
+     "r": 3.6,
+     "wins": 595,
+     "n": 600,
+     "phase": "B",
+     "verdict": "pass"
+    },
+    {
+     "r": 3.7,
+     "wins": 597,
+     "n": 600,
+     "phase": "B",
+     "verdict": "pass"
+    },
+    {
+     "r": 3.8,
+     "wins": 597,
+     "n": 600,
+     "phase": "A",
+     "verdict": "pass"
+    },
+    {
+     "r": 4.2,
+     "wins": 597,
+     "n": 600,
+     "phase": "A",
+     "verdict": "pass"
+    },
+    {
+     "r": 5.0,
+     "wins": 594,
+     "n": 600,
+     "phase": "A",
+     "verdict": "pass"
+    },
+    {
+     "r": 6.0,
+     "wins": 594,
+     "n": 600,
+     "phase": "A",
+     "verdict": "pass"
+    },
+    {
+     "r": 8.0,
+     "wins": 593,
+     "n": 600,
+     "phase": "A",
+     "verdict": "pass"
+    }
+   ]
+  },
+  {
+   "beta": 0.25,
+   "n_points": 14,
+   "r_star": 3.5579,
+   "interpolated_between": [
+    [
+     3.5,
+     73
+    ],
+    [
+     3.6,
+     465
+    ]
+   ],
+   "bracket_low_exclusive": 3.5,
+   "bracket_high_inclusive": 3.6,
+   "indeterminate": [],
+   "points": [
+    {
+     "r": 1.0,
+     "wins": 0,
+     "n": 600,
+     "phase": "A",
+     "verdict": "fail"
+    },
+    {
+     "r": 2.0,
+     "wins": 0,
+     "n": 600,
+     "phase": "A",
+     "verdict": "fail"
+    },
+    {
+     "r": 2.8,
+     "wins": 0,
+     "n": 600,
+     "phase": "A",
+     "verdict": "fail"
+    },
+    {
+     "r": 3.0,
+     "wins": 0,
+     "n": 600,
+     "phase": "D1",
+     "verdict": "fail"
+    },
+    {
+     "r": 3.2,
+     "wins": 0,
+     "n": 600,
+     "phase": "D1",
+     "verdict": "fail"
+    },
+    {
+     "r": 3.4,
+     "wins": 0,
+     "n": 600,
+     "phase": "A",
+     "verdict": "fail"
+    },
+    {
+     "r": 3.5,
+     "wins": 73,
+     "n": 600,
+     "phase": "B",
+     "verdict": "fail"
+    },
+    {
+     "r": 3.6,
+     "wins": 465,
+     "n": 600,
+     "phase": "B",
+     "verdict": "pass"
+    },
+    {
+     "r": 3.7,
+     "wins": 597,
+     "n": 600,
+     "phase": "B",
+     "verdict": "pass"
+    },
+    {
+     "r": 3.8,
+     "wins": 597,
+     "n": 600,
+     "phase": "A",
+     "verdict": "pass"
+    },
+    {
+     "r": 4.2,
+     "wins": 597,
+     "n": 600,
+     "phase": "A",
+     "verdict": "pass"
+    },
+    {
+     "r": 5.0,
+     "wins": 594,
+     "n": 600,
+     "phase": "A",
+     "verdict": "pass"
+    },
+    {
+     "r": 6.0,
+     "wins": 594,
+     "n": 600,
+     "phase": "A",
+     "verdict": "pass"
+    },
+    {
+     "r": 8.0,
+     "wins": 593,
+     "n": 600,
+     "phase": "A",
+     "verdict": "pass"
+    }
+   ]
+  },
+  {
+   "beta": 0.3,
+   "n_points": 8,
+   "r_star": 3.6434,
+   "interpolated_between": [
+    [
+     3.6,
+     73
+    ],
+    [
+     3.7,
+     596
+    ]
+   ],
+   "bracket_low_exclusive": 3.6,
+   "bracket_high_inclusive": 3.7,
+   "indeterminate": [],
+   "points": [
+    {
+     "r": 3.4,
+     "wins": 0,
+     "n": 600,
+     "phase": "D2a",
+     "verdict": "fail"
+    },
+    {
+     "r": 3.6,
+     "wins": 73,
+     "n": 600,
+     "phase": "D2a",
+     "verdict": "fail"
+    },
+    {
+     "r": 3.7,
+     "wins": 596,
+     "n": 600,
+     "phase": "D4a",
+     "verdict": "pass"
+    },
+    {
+     "r": 3.8,
+     "wins": 597,
+     "n": 600,
+     "phase": "D2a",
+     "verdict": "pass"
+    },
+    {
+     "r": 3.9,
+     "wins": 597,
+     "n": 600,
+     "phase": "D4a",
+     "verdict": "pass"
+    },
+    {
+     "r": 4.0,
+     "wins": 597,
+     "n": 600,
+     "phase": "D2a",
+     "verdict": "pass"
+    },
+    {
+     "r": 4.2,
+     "wins": 597,
+     "n": 600,
+     "phase": "D2a",
+     "verdict": "pass"
+    },
+    {
+     "r": 4.6,
+     "wins": 596,
+     "n": 600,
+     "phase": "D2a",
+     "verdict": "pass"
+    }
+   ]
+  },
+  {
+   "beta": 0.35,
+   "n_points": 14,
+   "r_star": 3.7431,
+   "interpolated_between": [
+    [
+     3.7,
+     76
+    ],
+    [
+     3.8,
+     596
+    ]
+   ],
+   "bracket_low_exclusive": 3.7,
+   "bracket_high_inclusive": 3.8,
+   "indeterminate": [],
+   "points": [
+    {
+     "r": 1.0,
+     "wins": 0,
+     "n": 600,
+     "phase": "A",
+     "verdict": "fail"
+    },
+    {
+     "r": 2.0,
+     "wins": 0,
+     "n": 600,
+     "phase": "A",
+     "verdict": "fail"
+    },
+    {
+     "r": 2.8,
+     "wins": 0,
+     "n": 600,
+     "phase": "A",
+     "verdict": "fail"
+    },
+    {
+     "r": 3.0,
+     "wins": 0,
+     "n": 600,
+     "phase": "D1",
+     "verdict": "fail"
+    },
+    {
+     "r": 3.2,
+     "wins": 0,
+     "n": 600,
+     "phase": "D1",
+     "verdict": "fail"
+    },
+    {
+     "r": 3.4,
+     "wins": 0,
+     "n": 600,
+     "phase": "A",
+     "verdict": "fail"
+    },
+    {
+     "r": 3.5,
+     "wins": 0,
+     "n": 600,
+     "phase": "B",
+     "verdict": "fail"
+    },
+    {
+     "r": 3.6,
+     "wins": 69,
+     "n": 600,
+     "phase": "B",
+     "verdict": "fail"
+    },
+    {
+     "r": 3.7,
+     "wins": 76,
+     "n": 600,
+     "phase": "B",
+     "verdict": "fail"
+    },
+    {
+     "r": 3.8,
+     "wins": 596,
+     "n": 600,
+     "phase": "A",
+     "verdict": "pass"
+    },
+    {
+     "r": 4.2,
+     "wins": 597,
+     "n": 600,
+     "phase": "A",
+     "verdict": "pass"
+    },
+    {
+     "r": 5.0,
+     "wins": 596,
+     "n": 600,
+     "phase": "A",
+     "verdict": "pass"
+    },
+    {
+     "r": 6.0,
+     "wins": 594,
+     "n": 600,
+     "phase": "A",
+     "verdict": "pass"
+    },
+    {
+     "r": 8.0,
+     "wins": 593,
+     "n": 600,
+     "phase": "A",
+     "verdict": "pass"
+    }
+   ]
+  },
+  {
+   "beta": 0.4,
+   "n_points": 8,
+   "r_star": 3.8882,
+   "interpolated_between": [
+    [
+     3.8,
+     69
+    ],
+    [
+     3.9,
+     331
+    ]
+   ],
+   "bracket_low_exclusive": 3.8,
+   "bracket_high_inclusive": 4.0,
+   "indeterminate": [
+    3.9
+   ],
+   "points": [
+    {
+     "r": 3.4,
+     "wins": 0,
+     "n": 600,
+     "phase": "D2a",
+     "verdict": "fail"
+    },
+    {
+     "r": 3.6,
+     "wins": 0,
+     "n": 600,
+     "phase": "D2a",
+     "verdict": "fail"
+    },
+    {
+     "r": 3.7,
+     "wins": 0,
+     "n": 600,
+     "phase": "D4a",
+     "verdict": "fail"
+    },
+    {
+     "r": 3.8,
+     "wins": 69,
+     "n": 600,
+     "phase": "D2a",
+     "verdict": "fail"
+    },
+    {
+     "r": 3.9,
+     "wins": 331,
+     "n": 600,
+     "phase": "D4a",
+     "verdict": "indeterminate"
+    },
+    {
+     "r": 4.0,
+     "wins": 597,
+     "n": 600,
+     "phase": "D2a",
+     "verdict": "pass"
+    },
+    {
+     "r": 4.2,
+     "wins": 597,
+     "n": 600,
+     "phase": "D2a",
+     "verdict": "pass"
+    },
+    {
+     "r": 4.6,
+     "wins": 596,
+     "n": 600,
+     "phase": "D2a",
+     "verdict": "pass"
+    }
+   ]
+  },
+  {
+   "beta": 0.5,
+   "n_points": 12,
+   "r_star": 4.1614,
+   "interpolated_between": [
+    [
+     4.1,
+     34
+    ],
+    [
+     4.2,
+     467
+    ]
+   ],
+   "bracket_low_exclusive": 4.1,
+   "bracket_high_inclusive": 4.2,
+   "indeterminate": [],
+   "points": [
+    {
+     "r": 1.0,
+     "wins": 0,
+     "n": 600,
+     "phase": "A",
+     "verdict": "fail"
+    },
+    {
+     "r": 2.0,
+     "wins": 0,
+     "n": 600,
+     "phase": "A",
+     "verdict": "fail"
+    },
+    {
+     "r": 2.8,
+     "wins": 0,
+     "n": 600,
+     "phase": "A",
+     "verdict": "fail"
+    },
+    {
+     "r": 3.4,
+     "wins": 0,
+     "n": 600,
+     "phase": "A",
+     "verdict": "fail"
+    },
+    {
+     "r": 3.8,
+     "wins": 0,
+     "n": 600,
+     "phase": "A",
+     "verdict": "fail"
+    },
+    {
+     "r": 3.9,
+     "wins": 0,
+     "n": 600,
+     "phase": "B",
+     "verdict": "fail"
+    },
+    {
+     "r": 4.0,
+     "wins": 0,
+     "n": 600,
+     "phase": "B",
+     "verdict": "fail"
+    },
+    {
+     "r": 4.1,
+     "wins": 34,
+     "n": 600,
+     "phase": "B",
+     "verdict": "fail"
+    },
+    {
+     "r": 4.2,
+     "wins": 467,
+     "n": 600,
+     "phase": "A",
+     "verdict": "pass"
+    },
+    {
+     "r": 5.0,
+     "wins": 596,
+     "n": 600,
+     "phase": "A",
+     "verdict": "pass"
+    },
+    {
+     "r": 6.0,
+     "wins": 596,
+     "n": 600,
+     "phase": "A",
+     "verdict": "pass"
+    },
+    {
+     "r": 8.0,
+     "wins": 594,
+     "n": 600,
+     "phase": "A",
+     "verdict": "pass"
+    }
+   ]
+  },
+  {
+   "beta": 0.6,
+   "n_points": 12,
+   "r_star": 4.543,
+   "interpolated_between": [
+    [
+     4.5,
+     77
+    ],
+    [
+     4.6,
+     596
+    ]
+   ],
+   "bracket_low_exclusive": 4.5,
+   "bracket_high_inclusive": 4.6,
+   "indeterminate": [],
+   "points": [
+    {
+     "r": 3.8,
+     "wins": 0,
+     "n": 600,
+     "phase": "D2b",
+     "verdict": "fail"
+    },
+    {
+     "r": 4.2,
+     "wins": 0,
+     "n": 600,
+     "phase": "D2b",
+     "verdict": "fail"
+    },
+    {
+     "r": 4.3,
+     "wins": 0,
+     "n": 600,
+     "phase": "D4b",
+     "verdict": "fail"
+    },
+    {
+     "r": 4.4,
+     "wins": 0,
+     "n": 600,
+     "phase": "D4b",
+     "verdict": "fail"
+    },
+    {
+     "r": 4.5,
+     "wins": 77,
+     "n": 600,
+     "phase": "D4b",
+     "verdict": "fail"
+    },
+    {
+     "r": 4.6,
+     "wins": 596,
+     "n": 600,
+     "phase": "D2b",
+     "verdict": "pass"
+    },
+    {
+     "r": 5.0,
+     "wins": 597,
+     "n": 600,
+     "phase": "D2b",
+     "verdict": "pass"
+    },
+    {
+     "r": 5.5,
+     "wins": 596,
+     "n": 600,
+     "phase": "D2b",
+     "verdict": "pass"
+    },
+    {
+     "r": 6.0,
+     "wins": 596,
+     "n": 600,
+     "phase": "D2b",
+     "verdict": "pass"
+    },
+    {
+     "r": 6.5,
+     "wins": 596,
+     "n": 600,
+     "phase": "D2b",
+     "verdict": "pass"
+    },
+    {
+     "r": 7.0,
+     "wins": 594,
+     "n": 600,
+     "phase": "D2b",
+     "verdict": "pass"
+    },
+    {
+     "r": 8.0,
+     "wins": 594,
+     "n": 600,
+     "phase": "D2b",
+     "verdict": "pass"
+    }
+   ]
+  },
+  {
+   "beta": 0.75,
+   "n_points": 20,
+   "r_star": 5.258,
+   "interpolated_between": [
+    [
+     5.25,
+     269
+    ],
+    [
+     5.3,
+     463
+    ]
+   ],
+   "bracket_low_exclusive": 5.2,
+   "bracket_high_inclusive": 5.3,
+   "indeterminate": [
+    5.25
+   ],
+   "points": [
+    {
+     "r": 1.0,
+     "wins": 0,
+     "n": 600,
+     "phase": "A",
+     "verdict": "fail"
+    },
+    {
+     "r": 2.0,
+     "wins": 0,
+     "n": 600,
+     "phase": "A",
+     "verdict": "fail"
+    },
+    {
+     "r": 2.8,
+     "wins": 0,
+     "n": 600,
+     "phase": "A",
+     "verdict": "fail"
+    },
+    {
+     "r": 3.4,
+     "wins": 0,
+     "n": 600,
+     "phase": "A",
+     "verdict": "fail"
+    },
+    {
+     "r": 3.8,
+     "wins": 0,
+     "n": 600,
+     "phase": "A",
+     "verdict": "fail"
+    },
+    {
+     "r": 4.2,
+     "wins": 0,
+     "n": 600,
+     "phase": "A",
+     "verdict": "fail"
+    },
+    {
+     "r": 5.0,
+     "wins": 0,
+     "n": 600,
+     "phase": "A",
+     "verdict": "fail"
+    },
+    {
+     "r": 5.1,
+     "wins": 0,
+     "n": 600,
+     "phase": "D3",
+     "verdict": "fail"
+    },
+    {
+     "r": 5.2,
+     "wins": 0,
+     "n": 600,
+     "phase": "D3",
+     "verdict": "fail"
+    },
+    {
+     "r": 5.25,
+     "wins": 269,
+     "n": 600,
+     "phase": "B",
+     "verdict": "indeterminate"
+    },
+    {
+     "r": 5.3,
+     "wins": 463,
+     "n": 600,
+     "phase": "D3",
+     "verdict": "pass"
+    },
+    {
+     "r": 5.4,
+     "wins": 598,
+     "n": 600,
+     "phase": "D3",
+     "verdict": "pass"
+    },
+    {
+     "r": 5.5,
+     "wins": 596,
+     "n": 600,
+     "phase": "B",
+     "verdict": "pass"
+    },
+    {
+     "r": 5.75,
+     "wins": 596,
+     "n": 600,
+     "phase": "B",
+     "verdict": "pass"
+    },
+    {
+     "r": 6.0,
+     "wins": 597,
+     "n": 600,
+     "phase": "A",
+     "verdict": "pass"
+    },
+    {
+     "r": 6.6,
+     "wins": 596,
+     "n": 600,
+     "phase": "D3",
+     "verdict": "pass"
+    },
+    {
+     "r": 6.7,
+     "wins": 596,
+     "n": 600,
+     "phase": "D3",
+     "verdict": "pass"
+    },
+    {
+     "r": 6.8,
+     "wins": 596,
+     "n": 600,
+     "phase": "D3",
+     "verdict": "pass"
+    },
+    {
+     "r": 6.9,
+     "wins": 596,
+     "n": 600,
+     "phase": "D3",
+     "verdict": "pass"
+    },
+    {
+     "r": 8.0,
+     "wins": 596,
+     "n": 600,
+     "phase": "A",
+     "verdict": "pass"
+    }
+   ]
+  },
+  {
+   "beta": 0.85,
+   "n_points": 17,
+   "r_star": 5.8747,
+   "interpolated_between": [
+    [
+     5.8,
+     82
+    ],
+    [
+     5.9,
+     374
+    ]
+   ],
+   "bracket_low_exclusive": 5.8,
+   "bracket_high_inclusive": 5.9,
+   "indeterminate": [],
+   "points": [
+    {
+     "r": 3.8,
+     "wins": 0,
+     "n": 600,
+     "phase": "D2b",
+     "verdict": "fail"
+    },
+    {
+     "r": 4.2,
+     "wins": 0,
+     "n": 600,
+     "phase": "D2b",
+     "verdict": "fail"
+    },
+    {
+     "r": 4.6,
+     "wins": 0,
+     "n": 600,
+     "phase": "D2b",
+     "verdict": "fail"
+    },
+    {
+     "r": 5.0,
+     "wins": 0,
+     "n": 600,
+     "phase": "D2b",
+     "verdict": "fail"
+    },
+    {
+     "r": 5.5,
+     "wins": 0,
+     "n": 600,
+     "phase": "D2b",
+     "verdict": "fail"
+    },
+    {
+     "r": 5.6,
+     "wins": 0,
+     "n": 600,
+     "phase": "D4c",
+     "verdict": "fail"
+    },
+    {
+     "r": 5.7,
+     "wins": 0,
+     "n": 600,
+     "phase": "D4c",
+     "verdict": "fail"
+    },
+    {
+     "r": 5.8,
+     "wins": 82,
+     "n": 600,
+     "phase": "D4c",
+     "verdict": "fail"
+    },
+    {
+     "r": 5.9,
+     "wins": 374,
+     "n": 600,
+     "phase": "D4c",
+     "verdict": "pass"
+    },
+    {
+     "r": 6.0,
+     "wins": 597,
+     "n": 600,
+     "phase": "D2b",
+     "verdict": "pass"
+    },
+    {
+     "r": 6.1,
+     "wins": 596,
+     "n": 600,
+     "phase": "D4c",
+     "verdict": "pass"
+    },
+    {
+     "r": 6.2,
+     "wins": 595,
+     "n": 600,
+     "phase": "D4c",
+     "verdict": "pass"
+    },
+    {
+     "r": 6.3,
+     "wins": 595,
+     "n": 600,
+     "phase": "D4c",
+     "verdict": "pass"
+    },
+    {
+     "r": 6.4,
+     "wins": 596,
+     "n": 600,
+     "phase": "D4c",
+     "verdict": "pass"
+    },
+    {
+     "r": 6.5,
+     "wins": 596,
+     "n": 600,
+     "phase": "D2b",
+     "verdict": "pass"
+    },
+    {
+     "r": 7.0,
+     "wins": 596,
+     "n": 600,
+     "phase": "D2b",
+     "verdict": "pass"
+    },
+    {
+     "r": 8.0,
+     "wins": 596,
+     "n": 600,
+     "phase": "D2b",
+     "verdict": "pass"
+    }
+   ]
+  },
+  {
+   "beta": 0.9,
+   "n_points": 17,
+   "r_star": 6.2039,
+   "interpolated_between": [
+    [
+     6.2,
+     288
+    ],
+    [
+     6.3,
+     596
+    ]
+   ],
+   "bracket_low_exclusive": 6.1,
+   "bracket_high_inclusive": 6.3,
+   "indeterminate": [
+    6.2
+   ],
+   "points": [
+    {
+     "r": 3.8,
+     "wins": 0,
+     "n": 600,
+     "phase": "D2b",
+     "verdict": "fail"
+    },
+    {
+     "r": 4.2,
+     "wins": 0,
+     "n": 600,
+     "phase": "D2b",
+     "verdict": "fail"
+    },
+    {
+     "r": 4.6,
+     "wins": 0,
+     "n": 600,
+     "phase": "D2b",
+     "verdict": "fail"
+    },
+    {
+     "r": 5.0,
+     "wins": 0,
+     "n": 600,
+     "phase": "D2b",
+     "verdict": "fail"
+    },
+    {
+     "r": 5.5,
+     "wins": 0,
+     "n": 600,
+     "phase": "D2b",
+     "verdict": "fail"
+    },
+    {
+     "r": 5.6,
+     "wins": 0,
+     "n": 600,
+     "phase": "D4c",
+     "verdict": "fail"
+    },
+    {
+     "r": 5.7,
+     "wins": 0,
+     "n": 600,
+     "phase": "D4c",
+     "verdict": "fail"
+    },
+    {
+     "r": 5.8,
+     "wins": 0,
+     "n": 600,
+     "phase": "D4c",
+     "verdict": "fail"
+    },
+    {
+     "r": 5.9,
+     "wins": 0,
+     "n": 600,
+     "phase": "D4c",
+     "verdict": "fail"
+    },
+    {
+     "r": 6.0,
+     "wins": 0,
+     "n": 600,
+     "phase": "D2b",
+     "verdict": "fail"
+    },
+    {
+     "r": 6.1,
+     "wins": 19,
+     "n": 600,
+     "phase": "D4c",
+     "verdict": "fail"
+    },
+    {
+     "r": 6.2,
+     "wins": 288,
+     "n": 600,
+     "phase": "D4c",
+     "verdict": "indeterminate"
+    },
+    {
+     "r": 6.3,
+     "wins": 596,
+     "n": 600,
+     "phase": "D4c",
+     "verdict": "pass"
+    },
+    {
+     "r": 6.4,
+     "wins": 597,
+     "n": 600,
+     "phase": "D4c",
+     "verdict": "pass"
+    },
+    {
+     "r": 6.5,
+     "wins": 600,
+     "n": 600,
+     "phase": "D2b",
+     "verdict": "pass"
+    },
+    {
+     "r": 7.0,
+     "wins": 596,
+     "n": 600,
+     "phase": "D2b",
+     "verdict": "pass"
+    },
+    {
+     "r": 8.0,
+     "wins": 596,
+     "n": 600,
+     "phase": "D2b",
+     "verdict": "pass"
+    }
+   ]
+  },
+  {
+   "beta": 1.0,
+   "n_points": 20,
+   "r_star": 6.9147,
+   "interpolated_between": [
+    [
+     6.9,
+     249
+    ],
+    [
+     7.0,
+     596
+    ]
+   ],
+   "bracket_low_exclusive": 6.8,
+   "bracket_high_inclusive": 7.0,
+   "indeterminate": [
+    6.9
+   ],
+   "points": [
+    {
+     "r": 1.0,
+     "wins": 0,
+     "n": 600,
+     "phase": "A",
+     "verdict": "fail"
+    },
+    {
+     "r": 2.0,
+     "wins": 0,
+     "n": 600,
+     "phase": "A",
+     "verdict": "fail"
+    },
+    {
+     "r": 2.8,
+     "wins": 0,
+     "n": 600,
+     "phase": "A",
+     "verdict": "fail"
+    },
+    {
+     "r": 3.4,
+     "wins": 0,
+     "n": 600,
+     "phase": "A",
+     "verdict": "fail"
+    },
+    {
+     "r": 3.8,
+     "wins": 0,
+     "n": 600,
+     "phase": "A",
+     "verdict": "fail"
+    },
+    {
+     "r": 4.2,
+     "wins": 0,
+     "n": 600,
+     "phase": "A",
+     "verdict": "fail"
+    },
+    {
+     "r": 5.0,
+     "wins": 0,
+     "n": 600,
+     "phase": "A",
+     "verdict": "fail"
+    },
+    {
+     "r": 5.1,
+     "wins": 0,
+     "n": 600,
+     "phase": "D3",
+     "verdict": "fail"
+    },
+    {
+     "r": 5.2,
+     "wins": 0,
+     "n": 600,
+     "phase": "D3",
+     "verdict": "fail"
+    },
+    {
+     "r": 5.3,
+     "wins": 0,
+     "n": 600,
+     "phase": "D3",
+     "verdict": "fail"
+    },
+    {
+     "r": 5.4,
+     "wins": 0,
+     "n": 600,
+     "phase": "D3",
+     "verdict": "fail"
+    },
+    {
+     "r": 6.0,
+     "wins": 0,
+     "n": 600,
+     "phase": "A",
+     "verdict": "fail"
+    },
+    {
+     "r": 6.5,
+     "wins": 0,
+     "n": 600,
+     "phase": "B",
+     "verdict": "fail"
+    },
+    {
+     "r": 6.6,
+     "wins": 0,
+     "n": 600,
+     "phase": "D3",
+     "verdict": "fail"
+    },
+    {
+     "r": 6.7,
+     "wins": 0,
+     "n": 600,
+     "phase": "D3",
+     "verdict": "fail"
+    },
+    {
+     "r": 6.8,
+     "wins": 9,
+     "n": 600,
+     "phase": "D3",
+     "verdict": "fail"
+    },
+    {
+     "r": 6.9,
+     "wins": 249,
+     "n": 600,
+     "phase": "D3",
+     "verdict": "indeterminate"
+    },
+    {
+     "r": 7.0,
+     "wins": 596,
+     "n": 600,
+     "phase": "B",
+     "verdict": "pass"
+    },
+    {
+     "r": 7.5,
+     "wins": 595,
+     "n": 600,
+     "phase": "B",
+     "verdict": "pass"
+    },
+    {
+     "r": 8.0,
+     "wins": 595,
+     "n": 600,
+     "phase": "A",
+     "verdict": "pass"
+    }
+   ]
+  }
+ ]
+}
